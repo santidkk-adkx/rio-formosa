@@ -47,7 +47,7 @@ footer{color:var(--tinta3);font-size:13px;margin-top:18px;line-height:1.5}
 <section>
   <h2>En pocas palabras</h2>
   <p>El modelo estima la altura del río Paraguay en el hidrómetro de Puerto Formosa para cada uno de los próximos
-  14 días. Usa tres cosas: lo que viene bajando por el río (la altura en Puerto Pilcomayo, aguas arriba), el
+  14 días. Usa tres cosas: lo que viene bajando por el río (la altura en Asunción y en Puerto Pilcomayo, aguas arriba), el
   "tapón" que hace el Paraná (la altura en Corrientes, que frena la salida del Paraguay) y la lluvia en la cuenca,
   medida y pronosticada. Corre tres veces por día y combina su resultado con el pronóstico oficial del INA,
   dándole más peso a la fuente que mejor viene acertando.</p>
@@ -62,6 +62,12 @@ footer{color:var(--tinta3);font-size:13px;margin-top:18px;line-height:1.5}
   <p>Ajustada con 2681 días estables de 1988 a 2026 (desvío ±33 cm). La diferencia entre ese equilibrio y la altura de hoy dice cuánto le "falta" subir o bajar a Formosa.</p>
   <h3>2. Tendencias</h3>
   <p>Cambios de 1, 3 y 7 días en los tres puertos, y la aceleración de Pilcomayo.</p>
+  <h3>2 bis. Asunción</h3>
+  <p>La altura medida cada día en el puerto de Asunción, pocos kilómetros aguas arriba de Pilcomayo: su nivel,
+  sus cambios de 1, 3 y 7 días y cuánto le "falta" subir o bajar a Pilcomayo según su equilibrio con Asunción
+  (<b>P ≈ 0,46 + 0,99 · A</b> en días estables). Se agregó el 20 de diciembre de 2026, con la serie histórica
+  de Asunción desde 1904. Si en la corrida todavía no está la lectura del día se usa la de ayer, y si tampoco
+  está, el modelo sigue sin Asunción.</p>
   <h3>3. Lluvia</h3>
   <p>Lluvia acumulada de 3 a 30 días en cuatro zonas de la cuenca (siete puntos entre Formosa y el Pantanal) y la lluvia pronosticada a 3 y 7 días.</p>
   <h3>4. Un modelo por plazo</h3>
@@ -84,9 +90,12 @@ footer{color:var(--tinta3);font-size:13px;margin-top:18px;line-height:1.5}
     <tr><th>Plazo</th><th>Este modelo</th><th>Suponer que no cambia</th></tr>
     <tr><td>1 día</td><td class="n">2 cm</td><td class="n">5 cm</td></tr>
     <tr><td>3 días</td><td class="n">5 cm</td><td class="n">15 cm</td></tr>
-    <tr><td>7 días</td><td class="n">10 cm</td><td class="n">34 cm</td></tr>
-    <tr><td>14 días</td><td class="n">21 cm</td><td class="n">64 cm</td></tr>
+    <tr><td>7 días</td><td class="n">9 cm</td><td class="n">34 cm</td></tr>
+    <tr><td>14 días</td><td class="n">19 cm</td><td class="n">64 cm</td></tr>
   </table></div>
+  <p>Sumar Asunción bajó el error en 18 de los 20 años probados. Con Formosa por encima de 7,80 m (alerta), el error
+  a 7 días pasó de 10,6 a 9,5 cm y a 14 días de 20,2 a 18,5 cm. Si solo está la lectura de ayer, queda más o menos
+  la mitad de esa mejora.</p>
   <h3>Limitaciones conocidas</h3>
   <ul>
     <li>En crecidas rápidas (Pilcomayo arriba de 6 m y subiendo más de 30 cm en 3 días) subestima unos 10 cm a 7 días y unos 32 cm a 14 días.</li>
@@ -107,6 +116,7 @@ footer{color:var(--tinta3);font-size:13px;margin-top:18px;line-height:1.5}
     <tr><td>Lluvia diaria medida (2006–hoy)</td><td><a href="https://power.larc.nasa.gov/">NASA POWER</a> (NASA Langley Research Center) y lluvia por cuenca del INA</td></tr>
     <tr><td>Lluvia pronosticada a 16 días (promedio GFS y ECMWF)</td><td><a href="https://open-meteo.com/">Open-Meteo</a>, licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
     <tr><td>Lluvia pronosticada a 72 h (WRF 4 km)</td><td><a href="https://www.smn.gob.ar/">Servicio Meteorológico Nacional</a>, datos abiertos</td></tr>
+    <tr><td>Altura diaria de Asunción (1904–hoy)</td><td><a href="https://www.meteorologia.gov.py/">Dirección de Meteorología e Hidrología del Paraguay</a> (lecturas de la Armada Paraguaya y la ANNP)</td></tr>
     <tr><td>Alturas históricas 1988–2005</td><td><a href="https://www.meteorologia.gov.py/">Dirección de Meteorología e Hidrología del Paraguay</a> e INA</td></tr>
     <tr><td>Crecida de 1983 y defensa de la ciudad</td><td>Gobierno de Formosa, INA y prensa (detalle y links en la página principal)</td></tr>
   </table></div>
