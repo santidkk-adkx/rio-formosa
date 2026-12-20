@@ -1,0 +1,10 @@
+# Pronóstico no oficial del río Paraguay en Puerto Formosa (Argentina)
+
+> Proyecto personal y no oficial (sin relación con el INA, Prefectura Naval, el SMN ni Defensa Civil) que estima la altura del río Paraguay en el hidrómetro de Puerto Formosa a 1–14 días, con Puerto Pilcomayo, Corrientes y lluvia en la cuenca, combinado con el pronóstico del INA. Código abierto bajo licencia MIT.
+
+- [Método, validación y fuentes](https://santidkk-adkx.github.io/rio-formosa/metodo/)
+- [Código fuente y README técnico](https://github.com/santidkk-adkx/prediccion-rio-formosa)
+- [Pronóstico actual](https://santidkk-adkx.github.io/rio-formosa/)
+- [Salida del último pronóstico en JSON](https://raw.githubusercontent.com/santidkk-adkx/prediccion-rio-formosa/main/salida/pronostico.json)
+
+Fuentes oficiales: INA (https://alerta.ina.gob.ar/), Prefectura Naval Argentina (https://contenidosweb.prefecturanaval.gob.ar/alturas/).
