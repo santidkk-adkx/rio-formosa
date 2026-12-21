@@ -47,7 +47,7 @@ footer{color:var(--tinta3);font-size:13px;margin-top:18px;line-height:1.5}
 <section>
   <h2>En pocas palabras</h2>
   <p>El modelo estima la altura del río Paraguay en el hidrómetro de Puerto Formosa para cada uno de los próximos
-  14 días. Usa tres cosas: lo que viene bajando por el río (la altura en Asunción y en Puerto Pilcomayo, aguas arriba), el
+  14 días. Usa tres cosas: lo que viene bajando por el río (la altura en Concepción, Asunción y Puerto Pilcomayo, aguas arriba), el
   "tapón" que hace el Paraná (la altura en Corrientes, que frena la salida del Paraguay) y la lluvia en la cuenca,
   medida y pronosticada. Corre tres veces por día y combina su resultado con el pronóstico oficial del INA,
   dándole más peso a la fuente que mejor viene acertando.</p>
@@ -68,6 +68,12 @@ footer{color:var(--tinta3);font-size:13px;margin-top:18px;line-height:1.5}
   (<b>P ≈ 0,46 + 0,99 · A</b> en días estables). Se agregó el 20 de diciembre de 2026, con la serie histórica
   de Asunción desde 1904. Si en la corrida todavía no está la lectura del día se usa la de ayer, y si tampoco
   está, el modelo sigue sin Asunción.</p>
+  <h3>2 ter. Concepción</h3>
+  <p>La subida de 3 y 7 días en el puerto de Concepción (Paraguay), unos 4 días aguas arriba de Asunción y unos 7
+  de Formosa. Se agregó el 21 de diciembre de 2026, con la serie de Concepción desde 1985. El nivel y la diferencia
+  con Asunción no se usan porque empeoraban el pronóstico en aguas altas. Si falta la lectura del día se usa la de
+  ayer, y si tampoco está, el modelo sigue sin Concepción. También se guarda cada día la altura de Vallemí, más
+  arriba, pero no entra en el modelo.</p>
   <h3>3. Lluvia</h3>
   <p>Lluvia acumulada de 3 a 30 días en cuatro zonas de la cuenca (siete puntos entre Formosa y el Pantanal) y la lluvia pronosticada a 3 y 7 días.</p>
   <h3>4. Un modelo por plazo</h3>
@@ -96,6 +102,10 @@ footer{color:var(--tinta3);font-size:13px;margin-top:18px;line-height:1.5}
   <p>Sumar Asunción bajó el error en 18 de los 20 años probados. Con Formosa por encima de 7,80 m (alerta), el error
   a 7 días pasó de 10,6 a 9,5 cm y a 14 días de 20,2 a 18,5 cm. Si solo está la lectura de ayer, queda más o menos
   la mitad de esa mejora.</p>
+  <p>Sumar las subidas de Concepción bajó el error a 14 días de 37,0 a 35,8 cm en general, y mejoró en 18 de los 20
+  años; a 3 y 7 días también mejora. Comparando año por año, la mejora es estadísticamente significativa
+  (p ≤ 0,002). En aguas altas (Formosa por encima de 6,5 m, 7 años) no hay diferencia significativa: a 14 días el
+  error pasó de 19,0 a 18,2 cm y a 7 días quedó igual.</p>
   <h3>Limitaciones conocidas</h3>
   <ul>
     <li>En crecidas rápidas (Pilcomayo arriba de 6 m y subiendo más de 30 cm en 3 días) subestima unos 10 cm a 7 días y unos 32 cm a 14 días.</li>
@@ -117,6 +127,7 @@ footer{color:var(--tinta3);font-size:13px;margin-top:18px;line-height:1.5}
     <tr><td>Lluvia pronosticada a 16 días (promedio GFS y ECMWF)</td><td><a href="https://open-meteo.com/">Open-Meteo</a>, licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></td></tr>
     <tr><td>Respaldo si Open-Meteo no responde: los mismos GFS y ECMWF, leídos directo</td><td>Datos abiertos de <a href="https://registry.opendata.aws/noaa-gfs-bdp-pds/">NOAA (GFS)</a> y <a href="https://www.ecmwf.int/en/forecasts/datasets/open-data">ECMWF</a>, licencia <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (ECMWF)</td></tr>
     <tr><td>Lluvia pronosticada a 72 h (WRF 4 km)</td><td><a href="https://www.smn.gob.ar/">Servicio Meteorológico Nacional</a>, datos abiertos</td></tr>
+    <tr><td>Altura diaria de Concepción y Vallemí (1985–hoy)</td><td><a href="https://www.meteorologia.gov.py/">Dirección de Meteorología e Hidrología del Paraguay</a></td></tr>
     <tr><td>Altura diaria de Asunción (1904–hoy)</td><td><a href="https://www.meteorologia.gov.py/">Dirección de Meteorología e Hidrología del Paraguay</a> (lecturas de la Armada Paraguaya y la ANNP)</td></tr>
     <tr><td>Alturas históricas 1988–2005</td><td><a href="https://www.meteorologia.gov.py/">Dirección de Meteorología e Hidrología del Paraguay</a> e INA</td></tr>
     <tr><td>Crecida de 1983 y defensa de la ciudad</td><td>Gobierno de Formosa, INA y prensa (detalle y links en la página principal)</td></tr>
