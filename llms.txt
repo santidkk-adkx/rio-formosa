@@ -5,6 +5,7 @@
 - [Método, validación y fuentes](https://santidkk-adkx.github.io/rio-formosa/metodo/)
 - [Código fuente y README técnico](https://github.com/santidkk-adkx/prediccion-rio-formosa)
 - [Pronóstico actual](https://santidkk-adkx.github.io/rio-formosa/)
+- [Mapa no oficial por barrios: por dónde entraría el agua, día por día](https://santidkk-adkx.github.io/rio-formosa/mapa/)
 - [Salida del último pronóstico en JSON](https://raw.githubusercontent.com/santidkk-adkx/prediccion-rio-formosa/main/salida/pronostico.json)
 
 Fuentes oficiales: INA (https://alerta.ina.gob.ar/), Prefectura Naval Argentina (https://contenidosweb.prefecturanaval.gob.ar/alturas/).
