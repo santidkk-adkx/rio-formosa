@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#0b1416" />
 <meta name="robots" content="noindex, nofollow" />
-<title>Formosa y el río — mapa no oficial por barrios</title>
+<title>Por dónde entra el agua — mapa no oficial de Formosa por barrios</title>
 <meta name="description" content="Estimación personal, no oficial: por dónde entraría el agua del río Paraguay en los barrios de Formosa, día por día, según el pronóstico de altura." />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="Formosa y el río — mapa no oficial por barrios" />
+<meta property="og:title" content="Por dónde entra el agua — mapa no oficial de Formosa por barrios" />
 <meta property="og:description" content="Estimación personal, no oficial: por dónde entraría el agua del río Paraguay, barrio por barrio y día por día." />
 <link rel="stylesheet" href="vendor/leaflet.css" />
 <style>
@@ -32,7 +32,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--rio); outli
 .cabeza::before { content: ""; position: fixed; z-index: -1; top: 0; left: 0; right: 0; height: 96px; background: linear-gradient(rgba(11, 20, 22, .88), transparent); }
 .creditos { position: absolute; right: 0; top: 48px; font-size: 10px; color: #c5d3d5; text-shadow: 0 0 3px #000; }
 .marca { text-shadow: 0 1px 6px #000, 0 0 2px #000; }
-.marca h1 { margin: 0; font: 400 25px/1.05 ui-serif, Georgia, "Times New Roman", serif; }
+.marca h1 { margin: 0; font: 400 23px/1.05 ui-serif, Georgia, "Times New Roman", serif; }
 .marca p { margin: 3px 0 0; font-size: 12px; color: #d3e0e1; }
 .botones { display: flex; gap: 8px; pointer-events: auto; }
 .redondo { width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--linea); background: var(--panel);
@@ -141,7 +141,8 @@ summary { min-height: 44px; display: flex; align-items: center; color: var(--rio
   .con-barrio .panel { bottom: calc(var(--hoja, 0px) + 8px); }
   .con-barrio .panel :is(.regla, .alerta, .resumen, .nota, .pies) { display: none; }
 }
-@media (max-width: 359px) { .cifra { font-size: 36px; } .marca h1 { font-size: 21px; } }
+@media (max-width: 389px) { .marca h1 { font-size: 20px; } }
+@media (max-width: 359px) { .cifra { font-size: 36px; } }
 @media (min-width: 900px) {
   .panel { left: 16px; right: auto; bottom: 16px; width: 380px; }
   .hoja { left: auto; right: 16px; bottom: 16px; width: 380px; max-height: calc(100dvh - 90px); border: 1px solid var(--linea); border-radius: 18px; }
@@ -153,12 +154,12 @@ summary { min-height: 44px; display: flex; align-items: center; color: var(--rio
 <div id="map"></div>
 
 <div class="cabeza">
-  <div class="marca"><h1>Formosa y el río</h1><p>Mapa no oficial por barrios</p></div>
+  <div class="marca"><h1>Por dónde entra el agua</h1><p>Mapa no oficial de Formosa por barrios</p></div>
   <div class="botones">
     <button class="redondo" id="btnGps" aria-label="Ir a mi ubicación"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>
     <button class="redondo" id="btnOpciones" aria-label="Opciones del mapa"><svg viewBox="0 0 24 24"><path d="M12 3 2.5 8.5 12 14l9.500-5.500zM3 13l9 5.200L21 13"/></svg></button>
   </div>
-  <span class="creditos">© OpenStreetMap, CARTO, Esri</span>
+  <span class="creditos">© OpenStreetMap · FABDEM · Esri</span>
 </div>
 
 <main class="panel" id="panel">
@@ -243,7 +244,7 @@ summary { min-height: 44px; display: flex; align-items: center; color: var(--rio
     <tr><td>Calles, avenidas y ubicación de barrios</td><td>© colaboradores de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, licencia ODbL</td></tr>
     <tr><td>Alturas del río</td><td>Prefectura Naval Argentina e INA</td></tr>
     <tr><td>Control con imágenes</td><td>Contiene datos modificados de Copernicus Sentinel-2 (2019)</td></tr>
-    <tr><td>Fondos del mapa</td><td>Oscuro: © CARTO y OpenStreetMap. Satélite: © Esri y sus proveedores</td></tr>
+    <tr><td>Fondos del mapa</td><td>Relieve: propio, a partir de FABDEM. Satélite: © Esri y sus proveedores</td></tr>
     <tr><td>Programa del mapa</td><td>Leaflet, licencia BSD de 2 cláusulas</td></tr>
   </table>
 
@@ -257,7 +258,7 @@ summary { min-height: 44px; display: flex; align-items: center; color: var(--rio
   <p class="chico">FABDEM se produce con Copernicus WorldDEM-30 © DLR e.V. 2010-2014 y © Airbus Defence and Space GmbH 2014-2018, provisto en el marco de COPERNICUS por la Unión Europea y la ESA; todos los derechos reservados. Las organizaciones a cargo del programa Copernicus no asumen ninguna responsabilidad por el uso de Copernicus WorldDEM-30.</p>
 
   <h2>Tu ubicación</h2>
-  <p>Si tocás el botón de ubicación, tu posición se usa solo en tu dispositivo para centrar el mapa. Este mapa no la guarda ni la envía, no usa cookies y no pide datos. Como cualquier página, al cargar los fondos y el pronóstico tu navegador se conecta con CARTO, Esri y GitHub, que ven tu dirección IP y qué zona del mapa se pide.</p>
+  <p>Si tocás el botón de ubicación, tu posición se usa solo en tu dispositivo para centrar el mapa. Este mapa no la guarda ni la envía, no usa cookies y no pide datos. Como cualquier página, al cargar el pronóstico o la imagen satelital tu navegador se conecta con GitHub y con Esri, que ven tu dirección IP. Esri ve también qué zona del mapa se pide.</p>
 </div></article>
 
 <script src="vendor/leaflet.js"></script>
@@ -305,10 +306,10 @@ summary { min-height: 44px; display: flex; align-items: center; color: var(--rio
       ? { paddingTopLeft: [12, 70], paddingBottomRight: [12, alto + 16] }
       : { paddingTopLeft: [410, 30], paddingBottomRight: [est.hoja ? 410 : 30, 30] };
   };
+  map.setMaxBounds(L.latLngBounds(G.bounds_wgs84).pad(.4));
   const CIUDAD = [[-26.222, -58.232], [-26.143, -58.148]];
 
   const bases = {
-    oscuro: L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png", { maxZoom: 19, subdomains: "abcd" }),
     satelite: L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", { maxZoom: 18 })
   };
 
@@ -344,7 +345,7 @@ summary { min-height: 44px; display: flex; align-items: center; color: var(--rio
   const zRel = await decodificar(R.z_rel);
   const hcrit = { [est.esc]: await decodificar(R[est.esc]) };
 
-  // Relieve propio: reemplaza al mapa de calles cuando no hay internet
+  // Relieve propio: es el fondo de siempre y no depende de ningún servicio
   let relieve = null;
   function capaRelieve() {
     if (relieve) return relieve;
@@ -364,14 +365,15 @@ summary { min-height: 44px; display: flex; align-items: center; color: var(--rio
     return relieve = new Lienzo(cv, 150);
   }
 
+  let fallas = 0;
   function ponerBase(cual) {
     est.base = cual;
+    fallas = 0;
     Object.values(bases).forEach(t => map.removeLayer(t));
     if (relieve) map.removeLayer(relieve);
     (bases[cual] || capaRelieve()).addTo(map);
   }
-  let fallas = 0;
-  Object.values(bases).forEach(t => t.on("tileerror", () => { if (++fallas === 4) ponerBase("relieve"); }));
+  bases.satelite.on("tileerror", () => { if (++fallas === 4) ponerBase("relieve"); });
 
   // Colores del agua según la profundidad en cm
   const PROF = [[0, [150, 222, 250]], [50, [76, 175, 230]], [100, [35, 125, 205]], [200, [40, 75, 175]], [450, [50, 30, 125]]];
@@ -882,7 +884,7 @@ summary { min-height: 44px; display: flex; align-items: center; color: var(--rio
     const radio = (n, v, t, si) => `<label class="op"><input type="radio" name="${n}" value="${v}" ${si ? "checked" : ""} />${t}</label>`;
     $("cuerpo").innerHTML = `
       <h3>Defensas</h3>${Object.entries(ESCENARIOS).map(([k, t]) => radio("esc", k, t, k === est.esc)).join("")}
-      <h3>Fondo</h3>${radio("base", "oscuro", "Oscuro", est.base === "oscuro")}${radio("base", "satelite", "Satélite", est.base === "satelite")}${radio("base", "relieve", "Relieve (sin internet)", est.base === "relieve")}
+      <h3>Fondo</h3>${radio("base", "relieve", "Relieve", est.base === "relieve")}${radio("base", "satelite", "Satélite (con internet)", est.base === "satelite")}
       <h3>Mostrar</h3>${[["agua", "Agua"], ["calles", "Calles"], ["barrios", "Límites de barrios"], ["nombres", "Nombres"], ["defensas", "Defensas y bombas"], ["avenidas", "Avenidas elevadas"], ["debiles", "Entradas de agua y puntos débiles"]].map(([k, t]) => `<label class="op"><input type="checkbox" value="${k}" ${map.hasLayer(capas[k]) ? "checked" : ""} />${t}</label>`).join("")}
       <h3>Referencias</h3>
       <p class="chico"><span class="linea" style="--c:#f0b75e"></span>Terraplén con altura medida por láser</p>
@@ -964,7 +966,7 @@ summary { min-height: 44px; display: flex; align-items: center; color: var(--rio
   if (hUrl) { est.h = Math.max(600, Math.min(1300, Math.round(hUrl * 100))); est.tocado = true; }
   if (location.hash === "#metodo") verMetodo(true);
   map.fitBounds(CIUDAD, margen());
-  ponerBase(navigator.onLine === false ? "relieve" : "oscuro");
+  ponerBase("relieve");
   dibujarControl();
   actualizar();
   ordenarNombres();
