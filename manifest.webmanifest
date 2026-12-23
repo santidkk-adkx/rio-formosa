@@ -1,0 +1,20 @@
+{
+  "id": "/rio-formosa/",
+  "name": "Río Paraguay en Formosa (no oficial)",
+  "short_name": "Río Formosa",
+  "description": "Altura del río, pronóstico a 14 días y mapa por barrios. Estimación personal, no oficial.",
+  "lang": "es-AR",
+  "start_url": "/rio-formosa/",
+  "scope": "/rio-formosa/",
+  "display": "standalone",
+  "background_color": "#f3f5f8",
+  "theme_color": "#0f2f57",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Mapa por barrios", "url": "/rio-formosa/mapa/", "icons": [{ "src": "icono-192.png", "sizes": "192x192" }] }
+  ]
+}
