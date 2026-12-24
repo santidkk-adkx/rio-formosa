@@ -41,6 +41,17 @@
         { "medio": "Diario Opinión", "fecha": "2026-12-23", "url": "https://www.diariopinion.com.ar/12304-persisten-las-inundaciones-en-san-jose-obrero-y-villa-jardin-vecinos-reclaman-bombas-operativas-y-asistencia-urgente" },
         { "medio": "El Comercial", "fecha": "2026-12-20", "url": "https://www.elcomercial.com.ar/59520-tras-la-presion-de-los-vecinos-llego-una-maquina-para-reforzar-la-barrera-del-san-jose-obrero" }
       ]
+    },
+    {
+      "tipo": "video",
+      "nombre": "Av. Ribereña",
+      "lat": -26.16415,
+      "lon": -58.16355,
+      "que": "Un video del miércoles 23 a las 13 muestra agua al lado de la avenida, que hace de barrera, y dice que está a unos 20 cm. Es una estimación a ojo: podrían ser unos 50 cm. El video no precisa el tramo, así que el ícono marca la avenida y no el lugar exacto.",
+      "modelo": "también muestra agua contra la avenida ese día, pero le da más margen, unos 2 metros o más. Esa altura está medida solo en el tramo frente a San Agustín; en el resto es estimada y la avenida podría ser más baja.",
+      "fuentes": [
+        { "medio": "Instagram", "fecha": "2026-12-23", "url": "https://www.instagram.com/reel/DhTCoiAh9X8/" }
+      ]
     }
   ]
 }
