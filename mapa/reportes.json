@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-23T23:52Z",
+  "revisado": "2026-12-24T18:00Z",
   "reportes": [
     {
       "tipo": "inundado",
@@ -29,6 +29,16 @@
       "fuentes": [
         { "medio": "El Monterizo", "fecha": "2026-12-21", "url": "https://elmonterizo.com/solidaridad-en-la-barrera-vecinos-asisten-a-familias-que-lo-perdieron-todo-en-isla-de-oro" },
         { "medio": "Diario Opinión", "fecha": "2026-12-18", "url": "https://www.diariopinion.com.ar/12273-el-rio-paraguay-entro-en-etapa-de-alerta-en-formosa-y-crecen-los-traslados-y-reclamos-vecinales-por-el-agua" }
+      ]
+    },
+    {
+      "tipo": "inundado",
+      "barrio": "Sagrado Corazón de María",
+      "que": "Calles con agua y familias con parte de sus pertenencias bajo agua.",
+      "causa": "Desborde del riacho El Pucú por la crecida del río.",
+      "fuentes": [
+        { "medio": "Radio Uno Formosa", "fecha": "2026-12-24", "url": "https://www.instagram.com/p/DhVbwQYHovs/" },
+        { "medio": "El Comercial", "fecha": "2026-12-24", "url": "https://www.elcomercial.com.ar/59624-desbordo-el-riacho-el-pucu-y-el-agua-avanzo-sobre-sagrado-corazon-hay-familias-con-sus-pertenencias-bajo-agua" }
       ]
     },
     {
