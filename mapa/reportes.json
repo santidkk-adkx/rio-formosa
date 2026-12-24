@@ -48,7 +48,7 @@
       "lat": -26.158,
       "lon": -58.15535,
       "que": "Un video del miércoles 23 a las 13 muestra agua al lado de la avenida, que hace de barrera, y dice que está a unos 20 cm. Es una estimación a ojo: podrían ser unos 50 cm. Por lo que se ve, es el tramo norte, entre el puente del riacho y Circuito Cinco; el lugar exacto es aproximado.",
-      "modelo": "también muestra agua a los dos lados de la avenida ese día, pero a la mano más alta le da unos 2 metros o más de margen y a la otra la pinta con agua. En ese tramo la altura no está medida: es una estimación, y la avenida podría ser bastante más baja.",
+      "modelo": "también muestra agua a los dos lados de la avenida ese día. En ese tramo no hay mediciones, así que el mapa usa la altura que se deduce de este mismo video: el agua pasaría la avenida con unos 9,9 metros en el puerto. No es una confirmación aparte.",
       "fuentes": [
         { "medio": "Instagram", "fecha": "2026-12-23", "url": "https://www.instagram.com/reel/DhTCoiAh9X8/" }
       ]
