@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-24T18:00Z",
+  "revisado": "2026-12-24T18:23Z",
   "reportes": [
     {
       "tipo": "inundado",
@@ -39,6 +39,28 @@
       "fuentes": [
         { "medio": "Radio Uno Formosa", "fecha": "2026-12-24", "url": "https://www.instagram.com/p/DhVbwQYHovs/" },
         { "medio": "El Comercial", "fecha": "2026-12-24", "url": "https://www.elcomercial.com.ar/59624-desbordo-el-riacho-el-pucu-y-el-agua-avanzo-sobre-sagrado-corazon-hay-familias-con-sus-pertenencias-bajo-agua" }
+      ]
+    },
+    {
+      "tipo": "inundado",
+      "barrio": "Santa Rosa",
+      "que": "Detrás del Anfiteatro, del otro lado de la barrera: a mediados de diciembre unas diez familias ya tenían agua en sus casas. El 24 el barrio seguía en situación crítica.",
+      "causa": "Crecida del río.",
+      "fuentes": [
+        { "medio": "Diario Opinión", "fecha": "2026-12-24", "url": "https://www.diariopinion.com.ar/12313-el-rio-paraguay-alcanzo-los-953-metros-en-formosa-y-el-ina-advierte-que-seguira-creciendo-por-dos-semanas" },
+        { "medio": "El Monterizo", "fecha": "2026-12-16", "url": "https://elmonterizo.com/una-familia-lleva-tres-semanas-a-la-intemperie-frente-a-su-casa-inundada-nadie-nos-viene-a-hacer-caso" },
+        { "medio": "El Comercial", "fecha": "2026-12-14", "url": "https://www.elcomercial.com.ar/59368-el-agua-ya-entro-a-las-casas-de-diez-familias-del-barrio-santa-rosa-hace-seis-dias-que-estamos-en-una-carpa" }
+      ]
+    },
+    {
+      "tipo": "inundado",
+      "barrio": "El Porvenir",
+      "que": "Zona de las ladrillerías: a mediados de diciembre unas 18 familias dejaban sus casas o sacaban sus cosas por el agua, según vecinos. El 24 el barrio seguía en situación crítica.",
+      "causa": "Crecida del río.",
+      "fuentes": [
+        { "medio": "Diario Opinión", "fecha": "2026-12-24", "url": "https://www.diariopinion.com.ar/12313-el-rio-paraguay-alcanzo-los-953-metros-en-formosa-y-el-ina-advierte-que-seguira-creciendo-por-dos-semanas" },
+        { "medio": "Diario Opinión", "fecha": "2026-12-16", "url": "https://www.diariopinion.com.ar/12246-vecinos-inundados-a-mi-me-ofrecieron-unas-20-chapas-de-carton-que-hago-con-eso-vivo-con-mi-hijo-y-no-vamos-a-entrar-los-dos-en-una-piecita-de-dos-por-dos" },
+        { "medio": "Prensa Libre", "fecha": "2026-12-16", "url": "https://www.prensalibreformosa.com/41618-el-drama-de-las-familias-inundadas-en-formosa-hace-tres-semanas-que-el-agua-entro-a-mi-casa-y-nadie-nos-viene-a-hacer-caso" }
       ]
     },
     {
