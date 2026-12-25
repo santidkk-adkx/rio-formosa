@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-25T18:00Z",
+  "revisado": "2026-12-25T18:05Z",
   "reportes": [
     {
       "tipo": "inundado",
@@ -102,10 +102,11 @@
       "nombre": "Canal de 8 de Octubre y 20 de Julio",
       "lat": -26.134,
       "lon": -58.149,
-      "que": "Dos videos de personas distintas muestran agua en la misma zona, cerca de la escuela 481. En el del jueves 24 a las 17, Gabriela Neme dice que el canal está al límite y que hay vecinos que se autoevacúan. En el del viernes 25, Tyntu Ruiz, que se presenta como periodista, muestra una calle de tierra con agua en 8 de Octubre. No se ven casas con agua; el lugar exacto es aproximado.",
+      "que": "Tres videos de dos personas distintas muestran agua en la zona, cerca de la escuela 481. En el del jueves 24 a las 17, Gabriela Neme dice que el canal está al límite y que hay vecinos que se autoevacúan. En los del viernes 25, Tyntu Ruiz, que se presenta como periodista, muestra una calle de tierra con agua en 8 de Octubre y, en otro, casillas y patios inundados. La descripción de este último dice 8 de Octubre Bis, pero el texto sobre el video dice Dalmacia. El lugar exacto es aproximado.",
       "modelo": "el río entraría a 20 de Julio con unos 10,7 metros en el puerto y a 8 de Octubre con unos 11,6, y el viernes 25 a las 12 marcó 9,88: esta agua llegó antes de lo calculado. Puede venir del río por el canal o ser agua de lluvia; los videos no permiten saberlo.",
       "fuentes": [
         { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYRmf6xjl2/" },
+        { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYA7RTxDo0/" },
         { "medio": "Instagram", "fecha": "2026-12-24", "url": "https://www.instagram.com/reel/DhWE6gAtW6_/" }
       ]
     },
