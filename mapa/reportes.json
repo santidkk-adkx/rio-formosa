@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-25T20:02Z",
+  "revisado": "2026-12-25T20:05Z",
   "reportes": [
     {
       "tipo": "inundado",
@@ -64,6 +64,16 @@
       ]
     },
     {
+      "tipo": "inundado",
+      "barrio": "La Floresta",
+      "que": "El miércoles 23 el agua empezaba a cubrir la calle Andrés Chazarreta. El jueves 24 avanzaba sobre las viviendas y algunas familias se autoevacuaban. Según los vecinos, llegó a un tubo que pasa por debajo de la barrera.",
+      "causa": "Desborde de los riachos, según La Mañana, con el río en crecida.",
+      "fuentes": [
+        { "medio": "Diario Opinión", "fecha": "2026-12-24", "url": "https://www.diariopinion.com.ar/12313-el-rio-paraguay-alcanzo-los-953-metros-en-formosa-y-el-ina-advierte-que-seguira-creciendo-por-dos-semanas" },
+        { "medio": "La Mañana", "fecha": "2026-12-23", "url": "https://www.instagram.com/reel/DhTKBZBgXqr/" }
+      ]
+    },
+    {
       "tipo": "critico",
       "punto": "B2",
       "nombre": "Barrera y bombas de 9 de Julio",
@@ -119,17 +129,6 @@
       "modelo": "el río entra a este barrio desde unos 7,5 metros en el puerto, y con los 9,88 del viernes 25 a las 12 cubriría cerca del 40 % del barrio. El video muestra agua, pero no alcanza para saber cuánta hay ni si es del río o de la lluvia.",
       "fuentes": [
         { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYQW8dE7Um/" }
-      ]
-    },
-    {
-      "tipo": "video",
-      "nombre": "Barrio La Floresta",
-      "lat": -26.156,
-      "lon": -58.1802,
-      "que": "Un video del miércoles 23 muestra agua en el barrio. El jueves 24, Diario Opinión contó que el agua avanzaba sobre las viviendas y que algunas familias se autoevacuaban. Según los vecinos, llegó a un tubo que pasa por debajo de la barrera. El ícono marca el barrio, no el lugar exacto.",
-      "modelo": "el agua entraría a este barrio con unos 9,8 metros en el puerto (entre 9,2 y 10,1), y el viernes 25 a las 12 el río marcó 9,88: es compatible con lo informado. El mapa no tiene en cuenta el tubo.",
-      "fuentes": [
-        { "medio": "Instagram", "fecha": "2026-12-23", "url": "https://www.instagram.com/reel/DhTKBZBgXqr/" }
       ]
     }
   ]
