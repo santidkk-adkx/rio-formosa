@@ -75,14 +75,14 @@
       ]
     },
     {
-      "tipo": "video",
+      "tipo": "lugar",
       "nombre": "Av. Ribereña, tramo norte",
       "lat": -26.158,
       "lon": -58.15535,
-      "que": "Una foto que publicó el viernes 25 Diario Ahora Litoral muestra agua sobre parte de la calzada, contra el cordón; el resto se ve seco. Dos días antes, un video mostraba el agua al lado de la avenida, a entre 20 y 50 cm de llegar, a ojo. Por lo que se ve, es el tramo norte, entre el puente del riacho y Circuito Cinco; el lugar exacto es aproximado.",
+      "que": "Una foto que publicó el viernes 25 Diario Ahora Litoral muestra agua del río sobre parte de la calzada, contra el cordón; el resto se ve seco. Dos días antes, un video mostraba el agua al lado de la avenida, a entre 20 y 50 cm de llegar, a ojo. Es el tramo norte, entre el puente del riacho y Circuito Cinco; el punto exacto es aproximado. Hasta ahora lo publicó un solo medio.",
       "modelo": "en ese tramo el agua pasaría la avenida con unos 9,9 metros en el puerto, y el viernes 25 a las 6 el río marcó 9,84: es compatible con la foto. Esa altura no está medida, se dedujo del video del 23.",
       "fuentes": [
-        { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/p/DhX6SqtI3cD/" },
+        { "medio": "Diario Ahora Litoral", "fecha": "2026-12-25", "url": "https://www.instagram.com/p/DhX6SqtI3cD/" },
         { "medio": "Instagram", "fecha": "2026-12-23", "url": "https://www.instagram.com/reel/DhTCoiAh9X8/" }
       ]
     }
