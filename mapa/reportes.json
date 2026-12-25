@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-25T17:38Z",
+  "revisado": "2026-12-25T18:00Z",
   "reportes": [
     {
       "tipo": "inundado",
@@ -107,6 +107,17 @@
       "fuentes": [
         { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYRmf6xjl2/" },
         { "medio": "Instagram", "fecha": "2026-12-24", "url": "https://www.instagram.com/reel/DhWE6gAtW6_/" }
+      ]
+    },
+    {
+      "tipo": "video",
+      "nombre": "Entrada al barrio Laura Vicuña",
+      "lat": -26.205,
+      "lon": -58.2204,
+      "que": "Un video publicado el viernes 25 por un particular muestra agua que empieza a cubrir el borde de una calle de tierra. Dice que avanza sobre la entrada del barrio Laura Vicuña. No se ven casas con agua. No dice en qué calle es: el ícono marca el barrio, no el lugar exacto.",
+      "modelo": "el río entra a este barrio desde unos 7,5 metros en el puerto, y con los 9,88 del viernes 25 a las 12 cubriría cerca del 40 % del barrio. El video muestra agua, pero no alcanza para saber cuánta hay ni si es del río o de la lluvia.",
+      "fuentes": [
+        { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYQW8dE7Um/" }
       ]
     }
   ]
