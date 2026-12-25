@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-24T18:23Z",
+  "revisado": "2026-12-25T14:36Z",
   "reportes": [
     {
       "tipo": "inundado",
@@ -79,9 +79,10 @@
       "nombre": "Av. Ribereña, tramo norte",
       "lat": -26.158,
       "lon": -58.15535,
-      "que": "Un video del miércoles 23 a las 13 muestra agua al lado de la avenida, que hace de barrera, y dice que está a unos 20 cm. Es una estimación a ojo: podrían ser unos 50 cm. Por lo que se ve, es el tramo norte, entre el puente del riacho y Circuito Cinco; el lugar exacto es aproximado.",
-      "modelo": "también muestra agua a los dos lados de la avenida ese día. En ese tramo no hay mediciones, así que el mapa usa la altura que se deduce de este mismo video: el agua pasaría la avenida con unos 9,9 metros en el puerto. No es una confirmación aparte.",
+      "que": "Una foto que publicó el viernes 25 Diario Ahora Litoral muestra agua sobre parte de la calzada, contra el cordón; el resto se ve seco. Dos días antes, un video mostraba el agua al lado de la avenida, a entre 20 y 50 cm de llegar, a ojo. Por lo que se ve, es el tramo norte, entre el puente del riacho y Circuito Cinco; el lugar exacto es aproximado.",
+      "modelo": "en ese tramo el agua pasaría la avenida con unos 9,9 metros en el puerto, y el viernes 25 a las 6 el río marcó 9,84: es compatible con la foto. Esa altura no está medida, se dedujo del video del 23.",
       "fuentes": [
+        { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/p/DhX6SqtI3cD/" },
         { "medio": "Instagram", "fecha": "2026-12-23", "url": "https://www.instagram.com/reel/DhTCoiAh9X8/" }
       ]
     }
