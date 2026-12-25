@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-25T20:05Z",
+  "revisado": "2026-12-25T23:21Z",
   "reportes": [
     {
       "tipo": "inundado",
@@ -71,6 +71,16 @@
       "fuentes": [
         { "medio": "Diario Opinión", "fecha": "2026-12-24", "url": "https://www.diariopinion.com.ar/12313-el-rio-paraguay-alcanzo-los-953-metros-en-formosa-y-el-ina-advierte-que-seguira-creciendo-por-dos-semanas" },
         { "medio": "La Mañana", "fecha": "2026-12-23", "url": "https://www.instagram.com/reel/DhTKBZBgXqr/" }
+      ]
+    },
+    {
+      "tipo": "inundado",
+      "barrio": "El Palomar",
+      "que": "El viernes 25 el agua había entrado en viviendas, sobre todo en calles cercanas al riacho, y varias familias fueron evacuadas. A mediados de diciembre ya había casas con agua.",
+      "causa": "El riacho no puede desaguar en el río Paraguay porque el río está alto.",
+      "fuentes": [
+        { "medio": "El Comercial", "fecha": "2026-12-25", "url": "https://www.elcomercial.com.ar/59634-el-agua-avanzo-sobre-el-barrio-el-palomar-y-varias-familias-debieron-ser-evacuadas" },
+        { "medio": "Diario Opinión", "fecha": "2026-12-16", "url": "https://www.diariopinion.com.ar/12246-vecinos-inundados-a-mi-me-ofrecieron-unas-20-chapas-de-carton-que-hago-con-eso-vivo-con-mi-hijo-y-no-vamos-a-entrar-los-dos-en-una-piecita-de-dos-por-dos" }
       ]
     },
     {
