@@ -146,8 +146,8 @@
       "nombre": "San Juan Uno",
       "lat": -26.1625,
       "lon": -58.2005,
-      "que": "Un video publicado el viernes 25 por Daniel Flores muestra una calle cubierta de agua y vecinos caminando por ella. Dice que es el barrio San Juan Uno. El mismo día, otra cuenta pidió camionetas para ayudar a familias del barrio a sacar sus cosas. El video no dice en qué calle es: el ícono marca el barrio San Juan del mapa, no el lugar exacto.",
-      "modelo": "el río entraría a San Juan con unos 10,7 metros en el puerto, y el viernes 25 a las 12 marcó 9,88: esta agua llegó antes de lo calculado. Puede ser lluvia acumulada o agua que entró por un desagüe; el video no permite saberlo. El mapa no calcula desagües ni bombas.",
+      "que": "Un video publicado el viernes 25 por Daniel Flores muestra una calle cubierta de agua y vecinos caminando por ella. Dice que es el barrio San Juan Uno. El mismo día, otra cuenta pidió camionetas para ayudar a familias del barrio a sacar sus cosas. El sábado 26, un vecino contó en Instagram que el agua pasaba la barrera por una alcantarilla y que la taparon entre varios; está sin confirmar. El video no dice en qué calle es: el ícono marca el barrio San Juan del mapa, no el lugar exacto.",
+      "modelo": "el río entraría a San Juan con unos 10,7 metros en el puerto, y el viernes 25 a las 12 marcó 9,88: esta agua llegó antes de lo calculado. Una parte del barrio está más baja que el río y el mapa la da por protegida por la barrera: si una alcantarilla deja pasar el agua, se inunda antes. También puede ser lluvia acumulada. El mapa no calcula desagües ni bombas.",
       "fuentes": [
         { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYZNlsirsb/" },
         { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYa1f1uKWO/" }
