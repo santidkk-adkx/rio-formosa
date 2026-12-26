@@ -2,5 +2,13 @@
   "fila": 1,
   "marca": "",
   "revisado": "2026-12-26T14:54Z",
-  "reportes": []
+  "reportes": [
+    {
+      "lat": -26.129,
+      "lon": -58.219,
+      "pasa": "No anda una bomba o un desagüe",
+      "fecha": "2026-12-26",
+      "comentario": "Zona de La Celina, lote 67, al lado de Namqom: el agua se estanca porque un zanjón está cerrado."
+    }
+  ]
 }
