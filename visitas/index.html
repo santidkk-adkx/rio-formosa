@@ -39,13 +39,14 @@ a{color:#1f5f9e}
 </section>
 <section>
   <h2>Qué se cuenta</h2>
-  <p class="nota">Cada vez que alguien abre la página, no personas distintas: quien entra tres veces suma tres. No se cuentan las recargas ni a quienes bloquean este tipo de servicios. Un guion quiere decir que el dato no se pudo leer.</p>
+  <p class="nota">Cada vez que alguien abre la página, no personas distintas: quien entra tres veces suma tres. No se cuentan las recargas ni a quienes bloquean este tipo de servicios. Se cuenta desde el 26/12/2026. Un guion quiere decir que ese día no se contaba o que el dato no se pudo leer.</p>
   <p class="nota">El consumo supone 15 KB por apertura del pronóstico y 1,4 MB por apertura del mapa. Suele ser menos, porque el celular guarda archivos de una visita a la otra. GitHub no publica la cifra real; su límite orientativo es de 100 GB por mes.</p>
   <p class="nota">Los números los guarda <a href="https://v2.jasoncameron.dev/abacus" rel="noopener">Abacus</a>, un servicio gratuito y sin cuenta.</p>
 </section>
 </main>
 <script>
 const BASE = "https://abacus.jasoncameron.dev/get/rio-formosa/";
+const INICIO = "2026-12-26"; // primer día con contador
 const num = v => v === null ? "–" : v.toLocaleString("es-AR");
 // 404 = nadie entró ese día; cualquier otra falla = null (no se sabe)
 const leer = clave => fetch(BASE + clave, { credentials: "omit", referrerPolicy: "no-referrer", cache: "no-store", signal: AbortSignal.timeout(10000) })
@@ -56,10 +57,10 @@ const fila = (nombre, vals) => {
   return tr;
 };
 (async () => {
-  // Fecha argentina. Son 22 lecturas: el servicio permite 30 cada 10 segundos.
+  // Fecha argentina. Son hasta 22 lecturas: el servicio permite 30 cada 10 segundos.
   const dias = [...Array(10)].map((_, i) => new Date(Date.now() - 3 * 36e5 - i * 864e5).toISOString().slice(0, 10));
   const par = c => Promise.all([leer("pagina-" + c), leer("mapa-" + c)]);
-  const [mes, ...porDia] = await Promise.all([par(dias[0].slice(0, 7)), ...dias.map(par)]);
+  const [mes, ...porDia] = await Promise.all([par(dias[0].slice(0, 7)), ...dias.map(d => d < INICIO ? [null, null] : par(d))]);
   document.getElementById("mes").append(fila("Aperturas", mes));
   document.getElementById("dias").append(...dias.map((d, i) => fila(i ? d.slice(8) + "/" + d.slice(5, 7) : "Hoy", porDia[i])));
   const gb = (mes[0] * 0.015 + mes[1] * 1.4) / 1000;
