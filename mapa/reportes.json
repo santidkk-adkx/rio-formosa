@@ -23,16 +23,6 @@
     },
     {
       "tipo": "inundado",
-      "barrio": "Isla de Oro",
-      "que": "Familias que tuvieron que dejar sus casas por el avance del agua; algunas sacaron sus cosas en canoa y armaron carpas sobre la barrera.",
-      "causa": "Crecida del río: el barrio queda fuera de la defensa.",
-      "fuentes": [
-        { "medio": "El Monterizo", "fecha": "2026-12-21", "url": "https://elmonterizo.com/solidaridad-en-la-barrera-vecinos-asisten-a-familias-que-lo-perdieron-todo-en-isla-de-oro" },
-        { "medio": "Diario Opinión", "fecha": "2026-12-18", "url": "https://www.diariopinion.com.ar/12273-el-rio-paraguay-entro-en-etapa-de-alerta-en-formosa-y-crecen-los-traslados-y-reclamos-vecinales-por-el-agua" }
-      ]
-    },
-    {
-      "tipo": "inundado",
       "barrio": "Sagrado Corazón de María",
       "que": "Calles con agua y familias con parte de sus pertenencias bajo agua.",
       "causa": "Desborde del riacho El Pucú por la crecida del río.",
@@ -81,6 +71,16 @@
       "fuentes": [
         { "medio": "El Comercial", "fecha": "2026-12-25", "url": "https://www.elcomercial.com.ar/59634-el-agua-avanzo-sobre-el-barrio-el-palomar-y-varias-familias-debieron-ser-evacuadas" },
         { "medio": "Diario Opinión", "fecha": "2026-12-16", "url": "https://www.diariopinion.com.ar/12246-vecinos-inundados-a-mi-me-ofrecieron-unas-20-chapas-de-carton-que-hago-con-eso-vivo-con-mi-hijo-y-no-vamos-a-entrar-los-dos-en-una-piecita-de-dos-por-dos" }
+      ]
+    },
+    {
+      "tipo": "inundado",
+      "barrio": "Villa del Carmen",
+      "que": "El viernes 25 a la tarde el municipio evacuó a vecinos con sus vehículos. El barrio ahora se llama Virgen del Carmen, por ordenanza.",
+      "causa": "Desborde del riacho San Hilario, según Diario Opinión.",
+      "fuentes": [
+        { "medio": "Diario Ahora Litoral", "fecha": "2026-12-25", "url": "https://www.instagram.com/p/DhY0IhDo-l3/" },
+        { "medio": "Diario Opinión", "fecha": "2026-12-24", "url": "https://www.diariopinion.com.ar/12313-el-rio-paraguay-alcanzo-los-953-metros-en-formosa-y-el-ina-advierte-que-seguira-creciendo-por-dos-semanas" }
       ]
     },
     {
@@ -139,6 +139,18 @@
       "modelo": "el río entra a este barrio desde unos 7,5 metros en el puerto, y con los 9,88 del viernes 25 a las 12 cubriría cerca del 40 % del barrio. El video muestra agua, pero no alcanza para saber cuánta hay ni si es del río o de la lluvia.",
       "fuentes": [
         { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYQW8dE7Um/" }
+      ]
+    },
+    {
+      "tipo": "video",
+      "nombre": "San Juan Uno",
+      "lat": -26.1625,
+      "lon": -58.2005,
+      "que": "Un video publicado el viernes 25 por Daniel Flores muestra una calle cubierta de agua y vecinos caminando por ella. Dice que es el barrio San Juan Uno. El mismo día, otra cuenta pidió camionetas para ayudar a familias del barrio a sacar sus cosas. El video no dice en qué calle es: el ícono marca el barrio San Juan del mapa, no el lugar exacto.",
+      "modelo": "el río entraría a San Juan con unos 10,7 metros en el puerto, y el viernes 25 a las 12 marcó 9,88: esta agua llegó antes de lo calculado. Puede ser lluvia acumulada o agua que entró por un desagüe; el video no permite saberlo. El mapa no calcula desagües ni bombas.",
+      "fuentes": [
+        { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYZNlsirsb/" },
+        { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYa1f1uKWO/" }
       ]
     }
   ]
