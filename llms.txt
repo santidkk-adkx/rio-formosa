@@ -6,6 +6,8 @@
 - [Código fuente y README técnico](https://github.com/santidkk-adkx/prediccion-rio-formosa)
 - [Pronóstico actual](https://santidkk-adkx.github.io/rio-formosa/)
 - [Mapa no oficial por barrios: por dónde entraría el agua, día por día](https://santidkk-adkx.github.io/rio-formosa/mapa/)
+- [Armar la cuenta para una casa o un barrio, para pegar en cualquier IA](https://santidkk-adkx.github.io/rio-formosa/casa/)
+- [Altura del río con la que entra agua en cada barrio, en CSV](https://raw.githubusercontent.com/santidkk-adkx/mapa-rio-formosa/main/datos/ranking_barrios_inundacion.csv)
 - [Código del mapa](https://github.com/santidkk-adkx/mapa-rio-formosa)
 - [Salida del último pronóstico en JSON](https://raw.githubusercontent.com/santidkk-adkx/prediccion-rio-formosa/main/salida/pronostico.json)
 
