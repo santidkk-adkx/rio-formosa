@@ -1,7 +1,7 @@
 {
-  "fila": 2,
-  "marca": "26/12/2026 11:57:11",
-  "revisado": "2026-12-26T17:21Z",
+  "fila": 5,
+  "marca": "26/12/2026 17:45:34",
+  "revisado": "2026-12-26T23:22Z",
   "reportes": [
     {
       "lat": -26.129,
@@ -9,6 +9,19 @@
       "pasa": "No anda una bomba o un desagüe",
       "fecha": "2026-12-26",
       "comentario": "Zona de La Celina, lote 67, al lado de Namqom: el agua se estanca porque un zanjón está cerrado."
+    },
+    {
+      "lat": -26.1304,
+      "lon": -58.139,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-26",
+      "comentario": "El agua de la calle que va para Mojón de Fierro llegó al cementerio del 8 de Marzo."
+    },
+    {
+      "lat": -26.158,
+      "lon": -58.177,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-26"
     }
   ]
 }
