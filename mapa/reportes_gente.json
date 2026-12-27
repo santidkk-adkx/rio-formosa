@@ -1,7 +1,7 @@
 {
-  "fila": 5,
-  "marca": "26/12/2026 17:45:34",
-  "revisado": "2026-12-26T23:22Z",
+  "fila": 7,
+  "marca": "27/12/2026 3:02:30",
+  "revisado": "2026-12-27T11:21Z",
   "reportes": [
     {
       "lat": -26.129,
@@ -20,6 +20,12 @@
     {
       "lat": -26.158,
       "lon": -58.177,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-26"
+    },
+    {
+      "lat": -26.1953,
+      "lon": -58.2321,
       "pasa": "El agua está cerca, todavía no entró",
       "fecha": "2026-12-26"
     }
