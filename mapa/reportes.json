@@ -115,8 +115,8 @@
       "nombre": "Las Delicias, junto a la Av. Ribereña",
       "lat": -26.1704,
       "lon": -58.1668,
-      "que": "Un video publicado el viernes 25 por Tyntu Ruiz, que se presenta como periodista, muestra agua contra casas al pie de la Av. Ribereña. Dice que es el barrio Las Delicias y que el agua pasó porque la barrera filtró. En el video no se ve la filtración ni queda claro de qué lado de la avenida están las casas; el lugar exacto es aproximado.",
-      "modelo": "el río entraría a Las Delicias recién con unos 11,7 metros en el puerto, y el viernes 25 a las 12 marcó 9,88: no coincide con el video. El mapa no calcula filtraciones.",
+      "que": "Un video público del viernes 25 muestra agua contra casas al pie de la Av. Ribereña. Dice que es el barrio Las Delicias. No queda claro de qué lado de la avenida están las casas ni de dónde viene el agua; el lugar exacto es aproximado.",
+      "modelo": "el río entraría a Las Delicias recién con unos 11,7 metros en el puerto, y el viernes 25 a las 12 marcó 9,88: no coincide con el video.",
       "fuentes": [
         { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhX799Cx4eS/" }
       ]
@@ -126,7 +126,7 @@
       "nombre": "Canal de 8 de Octubre y 20 de Julio",
       "lat": -26.134,
       "lon": -58.149,
-      "que": "Tres videos de dos personas distintas muestran agua en la zona, cerca de la escuela 481. En el del jueves 24 a las 17, Gabriela Neme dice que el canal está al límite y que hay vecinos que se autoevacúan. En los del viernes 25, Tyntu Ruiz, que se presenta como periodista, muestra una calle de tierra con agua en 8 de Octubre y, en otro, casillas y patios inundados. La descripción de este último dice 8 de Octubre Bis, pero el texto sobre el video dice Dalmacia. El lugar exacto es aproximado.",
+      "que": "Tres videos públicos, de dos cuentas distintas, muestran agua en la zona, cerca de la escuela 481. El del jueves 24 a las 17 dice que el canal está al límite y que hay vecinos que se autoevacúan. Los del viernes 25 muestran una calle de tierra con agua en 8 de Octubre y, en otro, casillas y patios inundados. La descripción de este último dice 8 de Octubre Bis, pero el texto sobre el video dice Dalmacia. El lugar exacto es aproximado.",
       "modelo": "el río entraría a 20 de Julio con unos 10,7 metros en el puerto y a 8 de Octubre con unos 11,6, y el viernes 25 a las 12 marcó 9,88: esta agua llegó antes de lo calculado. Puede venir del río por el canal o ser agua de lluvia; los videos no permiten saberlo.",
       "fuentes": [
         { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYRmf6xjl2/" },
@@ -150,7 +150,7 @@
       "nombre": "San Juan Uno",
       "lat": -26.1625,
       "lon": -58.2005,
-      "que": "Un video publicado el viernes 25 por Daniel Flores muestra una calle cubierta de agua y vecinos caminando por ella. Dice que es el barrio San Juan Uno. El mismo día, otra cuenta pidió camionetas para ayudar a familias del barrio a sacar sus cosas. El sábado 26, un vecino contó en Instagram que el agua pasaba la barrera por una alcantarilla y que la taparon entre varios; está sin confirmar. El video no dice en qué calle es: el ícono marca el barrio San Juan del mapa, no el lugar exacto.",
+      "que": "Un video público del viernes 25 muestra una calle cubierta de agua y vecinos caminando por ella. Dice que es el barrio San Juan Uno. El mismo día, otra cuenta pidió camionetas para ayudar a familias del barrio a sacar sus cosas. El sábado 26, un vecino contó en Instagram que el agua pasaba la barrera por una alcantarilla y que la taparon entre varios; está sin confirmar. El video no dice en qué calle es: el ícono marca el barrio San Juan del mapa, no el lugar exacto.",
       "modelo": "el río entraría a San Juan con unos 10,7 metros en el puerto, y el viernes 25 a las 12 marcó 9,88: esta agua llegó antes de lo calculado. Una parte del barrio está más baja que el río y el mapa la da por protegida por la barrera: si una alcantarilla deja pasar el agua, se inunda antes. También puede ser lluvia acumulada. El mapa no calcula desagües ni bombas.",
       "fuentes": [
         { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYZNlsirsb/" },
