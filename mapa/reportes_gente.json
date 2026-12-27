@@ -1,7 +1,7 @@
 {
   "fila": 11,
   "marca": "27/12/2026 18:55:15",
-  "revisado": "2026-12-27T23:22Z",
+  "revisado": "2026-12-27T23:24Z",
   "reportes": [
     {
       "lat": -26.129,
@@ -75,6 +75,27 @@
       "lon": -58.1379,
       "pasa": "Hay agua en la calle",
       "fecha": "2026-12-27"
+    },
+    {
+      "lat": -26.2068,
+      "lon": -58.1655,
+      "pasa": "Se rompió o filtra una defensa",
+      "fecha": "2026-12-27",
+      "comentario": "Está entrando en la planta de tratamiento de aguas grises."
+    },
+    {
+      "lat": -26.2084,
+      "lon": -58.1646,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-27",
+      "comentario": "Entró en la planta y la barrera está baja en ese punto."
+    },
+    {
+      "lat": -26.2076,
+      "lon": -58.1662,
+      "pasa": "Se rompió o filtra una defensa",
+      "fecha": "2026-12-27",
+      "comentario": "Está filtrando agua en la planta potabilizadora, entra por el drenaje."
     }
   ]
 }
