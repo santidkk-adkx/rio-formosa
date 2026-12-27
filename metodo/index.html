@@ -84,7 +84,11 @@ footer{color:var(--tinta3);font-size:13px;margin-top:18px;line-height:1.5}
   <h3>Altura de hoy</h3>
   <p>La que muestra la página es la lectura de Prefectura, sin ajustes y con su hora. El modelo, en cambio, aprendió con el valor diario
   que publica el INA y parte de ese valor. Cuando el INA todavía no cargó el día, lo estima sumándole a la lectura la diferencia mediana de los últimos
-  días. En la crecida de diciembre de 2026 esa diferencia en Formosa es de 10 a 20 cm con la lectura de las 6 h. No sabemos a qué se debe.</p>
+  días. En la crecida de diciembre de 2026 el valor del INA en Formosa se parece a lo que Prefectura mide entre las 15 y las 20 h: mientras el río sube,
+  la lectura de las 6 h da unos 12 cm menos y la de las 9 h, unos 9.</p>
+  <p>Una lectura de Formosa que se aparta más de 25 cm de lo esperable (la anterior más el ritmo de los últimos tres días) no se usa, y la página
+  la muestra aparte con un aviso. Si falta la de hoy, el pronóstico parte del último día que la tiene. El cartel de récord sale solo de una lectura
+  de Prefectura.</p>
   <h3>4. Un modelo por plazo</h3>
   <p>Para cada plazo de 1 a 14 días se estima el cambio de altura con el promedio de dos modelos
   (regresión Ridge y gradient boosting), con más peso en aguas altas. Se entrena con datos de 1988 a hoy.</p>
@@ -94,7 +98,9 @@ footer{color:var(--tinta3);font-size:13px;margin-top:18px;line-height:1.5}
   <h3>6. Combinación con el INA</h3>
   <p>Se combinan tres pronósticos: el propio, el propio alimentado con la trayectoria que el INA pronostica para
   Pilcomayo y Corrientes, y el del INA para Formosa. Los pesos son proporcionales a la inversa del error
-  cuadrático medio que cada uno tuvo, por plazo, en las corridas ya verificadas.</p>
+  cuadrático medio que cada uno tuvo, por plazo, en las corridas ya verificadas. Cuentan solo los errores de la versión actual del modelo: las corridas
+  del 17 al 21 de diciembre de 2026, de versiones anteriores, se rehicieron con el código actual y los datos que había cada día
+  (salvo la lluvia pronosticada del 17 y el 18, que no se había guardado).</p>
   <p>Las probabilidades de superar una altura (por ejemplo, la crecida de 1983) son aproximadas y salen de ese mismo rango.</p>
 </section>
 
