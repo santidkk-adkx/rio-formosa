@@ -34,6 +34,41 @@
       "lon": -58.1947,
       "pasa": "Se rompió o filtra una defensa",
       "fecha": "2026-12-27"
+    },
+    {
+      "lat": -26.12,
+      "lon": -58.2228,
+      "pasa": "Hay agua en casas",
+      "fecha": "2026-12-27",
+      "comentario": "En Namqom hay partes bajo agua y en una casa llega a las rodillas. No dijo en qué calle: el punto marca el barrio, no el lugar."
+    },
+    {
+      "lat": -26.2039,
+      "lon": -58.2318,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-27",
+      "comentario": "El agua del riacho El Pucú está entrando a la avenida Los Pumas. No dijo a qué altura: el punto es aproximado."
+    },
+    {
+      "lat": -26.1967,
+      "lon": -58.2243,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-27",
+      "comentario": "En El Quebrachito entró el agua, hay gente que se está yendo y refuerzan la barrera a la altura de Maipú. El punto es aproximado."
+    },
+    {
+      "lat": -26.2004,
+      "lon": -58.1575,
+      "pasa": "Dicen que acá no hay agua",
+      "fecha": "2026-12-27",
+      "comentario": "En Lote 4 no hay agua. No dijo en qué parte: el punto marca el barrio, no el lugar."
+    },
+    {
+      "lat": -26.1968,
+      "lon": -58.1692,
+      "pasa": "Dicen que acá no hay agua",
+      "fecha": "2026-12-27",
+      "comentario": "En San José Obrero, al lado de la bomba, no está inundado. El punto es aproximado."
     }
   ]
 }
