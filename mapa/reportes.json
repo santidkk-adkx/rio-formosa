@@ -111,6 +111,18 @@
       ]
     },
     {
+      "tipo": "lugar",
+      "corte": true,
+      "nombre": "Paseo Ferroviario",
+      "lat": -26.1757,
+      "lon": -58.1664,
+      "que": "El sábado 26 cortaron el tránsito y empezaron a armar una barrera de contención al final de la calle Corrientes, en el acceso al paseo, porque el agua está cerca. La nota no dice que el agua haya llegado al paseo. El punto es aproximado.",
+      "modelo": "el terreno del paseo tiene partes bajas a unos 10,3 metros en el puerto y otras por encima de 11, y puede errar unos 40 cm. El domingo 27 a las 6 el río marcó 10,19. El mapa no tiene en cuenta la barrera nueva.",
+      "fuentes": [
+        { "medio": "El Comercial", "fecha": "2026-12-26", "url": "https://www.elcomercial.com.ar/59660-cortaron-el-paseo-ferroviario-y-el-agua-ya-cubre-gran-parte-de-la-avenida-riberena" }
+      ]
+    },
+    {
       "tipo": "video",
       "nombre": "Las Delicias, junto a la Av. Ribereña",
       "lat": -26.1704,
