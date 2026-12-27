@@ -1,7 +1,7 @@
 {
   "fila": 7,
   "marca": "27/12/2026 3:02:30",
-  "revisado": "2026-12-27T11:21Z",
+  "revisado": "2026-12-27T11:37Z",
   "reportes": [
     {
       "lat": -26.129,
@@ -28,6 +28,12 @@
       "lon": -58.2321,
       "pasa": "El agua está cerca, todavía no entró",
       "fecha": "2026-12-26"
+    },
+    {
+      "lat": -26.1584,
+      "lon": -58.1947,
+      "pasa": "Se rompió o filtra una defensa",
+      "fecha": "2026-12-27"
     }
   ]
 }
