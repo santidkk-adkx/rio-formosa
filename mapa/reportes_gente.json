@@ -1,7 +1,7 @@
 {
-  "fila": 7,
-  "marca": "27/12/2026 3:02:30",
-  "revisado": "2026-12-27T11:37Z",
+  "fila": 11,
+  "marca": "27/12/2026 18:55:15",
+  "revisado": "2026-12-27T23:22Z",
   "reportes": [
     {
       "lat": -26.129,
@@ -69,6 +69,12 @@
       "pasa": "Dicen que acá no hay agua",
       "fecha": "2026-12-27",
       "comentario": "En San José Obrero, al lado de la bomba, no está inundado. El punto es aproximado."
+    },
+    {
+      "lat": -26.1291,
+      "lon": -58.1379,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-27"
     }
   ]
 }
