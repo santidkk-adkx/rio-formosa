@@ -1,7 +1,7 @@
 {
-  "fila": 13,
-  "marca": "27/12/2026 21:56:23",
-  "revisado": "2026-12-28T11:21Z",
+  "fila": 16,
+  "marca": "28/12/2026 19:19:05",
+  "revisado": "2026-12-28T23:21Z",
   "reportes": [
     {
       "lat": -26.129,
@@ -152,6 +152,25 @@
       "pasa": "Hay agua en la calle",
       "fecha": "2026-12-28",
       "comentario": "En Luján entra agua del riacho Formosa por la entrada de Juan Pablo II, al lado de la ruta 11. El punto marca el barrio, no el lugar."
+    },
+    {
+      "lat": -26.1228,
+      "lon": -58.1509,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-28"
+    },
+    {
+      "lat": -26.1473,
+      "lon": -58.1593,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-28"
+    },
+    {
+      "lat": -26.1398,
+      "lon": -58.1937,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-28",
+      "comentario": "Sube desde el brazo del riacho Formosa y sube por esa calle; se necesita limpieza de desagües urgente."
     }
   ]
 }
