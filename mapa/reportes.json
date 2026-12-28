@@ -1,14 +1,16 @@
 {
-  "revisado": "2026-12-26T23:22Z",
+  "revisado": "2026-12-28T23:21Z",
   "reportes": [
     {
       "tipo": "inundado",
-      "barrio": "San José Obrero",
-      "que": "Casas con agua desde las lluvias del viernes 18.",
-      "causa": "Agua acumulada por las lluvias y una bomba averiada.",
+      "barrio": "Fachini",
+      "que": "La noche del sábado 26 entró agua y quedaron anegadas decenas de viviendas; algunas familias se autoevacuaron. Según vecinos citados por Agenfor el lunes 28, hay una bomba funcionando y el agua está bajando.",
+      "causa": "Rotura de una barrera de contención, según Diario Opinión y Prensa Libre. Vialidad Provincial contuvo el ingreso el domingo 27 a la tarde.",
+      "disputa": "Una referente que coordina tareas en el lugar dijo a Agenfor, el medio del Gobierno provincial, que la barrera no se rompió: se fisuró un caño subterráneo y por ahí pasó el agua.",
       "fuentes": [
-        { "medio": "Diario Opinión", "fecha": "2026-12-23", "url": "https://www.diariopinion.com.ar/12304-persisten-las-inundaciones-en-san-jose-obrero-y-villa-jardin-vecinos-reclaman-bombas-operativas-y-asistencia-urgente" },
-        { "medio": "El Comercial", "fecha": "2026-12-21", "url": "https://www.elcomercial.com.ar/59537-inundaciones-en-formosa-vecinos-de-lote-4-y-san-jose-obrero-siguen-afectados-por-el-avance-del-agua-y-reclaman-respuestas" }
+        { "medio": "Agenfor", "fecha": "2026-12-28", "url": "https://agenfor.com.ar/2026/12/vecinos-del-barrio-fachini-destacaron-el-rapido-accionar-de-vialidad-y-el-acompanamiento-del-gobierno-provincial/" },
+        { "medio": "Diario Opinión", "fecha": "2026-12-28", "url": "https://www.diariopinion.com.ar/12329-se-rompio-una-barrera-de-contencion-en-el-barrio-fachini-y-provoco-el-anegamiento-de-decenas-de-viviendas" },
+        { "medio": "Prensa Libre", "fecha": "2026-12-28", "url": "https://www.prensalibreformosa.com/41681-el-rio-paraguay-alcanzo-los-1032-metros-en-formosa-y-profundiza-la-emergencia-hidrica-en-numerosos-barrios-de-la-capital" }
       ]
     },
     {
@@ -85,17 +87,6 @@
       "fuentes": [
         { "medio": "Diario Ahora Litoral", "fecha": "2026-12-25", "url": "https://www.instagram.com/p/DhY0IhDo-l3/" },
         { "medio": "Diario Opinión", "fecha": "2026-12-24", "url": "https://www.diariopinion.com.ar/12313-el-rio-paraguay-alcanzo-los-953-metros-en-formosa-y-el-ina-advierte-que-seguira-creciendo-por-dos-semanas" }
-      ]
-    },
-    {
-      "tipo": "critico",
-      "punto": "B2",
-      "nombre": "Barrera y bombas de 9 de Julio",
-      "que": "Vecinos denunciaron una filtración en la barrera; se la reforzó con una máquina. También informan una bomba sin funcionar y que llevaron otra para reemplazarla.",
-      "disputa": "Vialidad Provincial niega que haya habido una filtración y dice que las bombas y las defensas están en buen estado.",
-      "fuentes": [
-        { "medio": "Diario Opinión", "fecha": "2026-12-23", "url": "https://www.diariopinion.com.ar/12304-persisten-las-inundaciones-en-san-jose-obrero-y-villa-jardin-vecinos-reclaman-bombas-operativas-y-asistencia-urgente" },
-        { "medio": "El Comercial", "fecha": "2026-12-20", "url": "https://www.elcomercial.com.ar/59520-tras-la-presion-de-los-vecinos-llego-una-maquina-para-reforzar-la-barrera-del-san-jose-obrero" }
       ]
     },
     {
