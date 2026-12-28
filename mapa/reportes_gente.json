@@ -124,6 +124,20 @@
       "pasa": "Hay agua en la calle",
       "fecha": "2026-12-27",
       "comentario": "El agua ya está en el Paseo Ferroviario y pusieron tierra para frenarla. El punto es aproximado."
+    },
+    {
+      "lat": -26.138,
+      "lon": -58.1493,
+      "pasa": "El agua ya bajó",
+      "fecha": "2026-12-27",
+      "comentario": "En Cánepa y San Juan, entre el 6 de Enero y el 8 de Octubre, el agua se retiró de un día al otro. El punto es aproximado."
+    },
+    {
+      "lat": -26.1315,
+      "lon": -58.1396,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-28",
+      "comentario": "El agua está llegando al cementerio nuevo, el que no se inauguró, por la calle de Mojón. El punto es aproximado."
     }
   ]
 }
