@@ -1,7 +1,7 @@
 {
-  "fila": 11,
-  "marca": "27/12/2026 18:55:15",
-  "revisado": "2026-12-27T23:24Z",
+  "fila": 13,
+  "marca": "27/12/2026 21:56:23",
+  "revisado": "2026-12-28T11:21Z",
   "reportes": [
     {
       "lat": -26.129,
@@ -96,6 +96,13 @@
       "pasa": "Se rompió o filtra una defensa",
       "fecha": "2026-12-27",
       "comentario": "Está filtrando agua en la planta potabilizadora, entra por el drenaje."
+    },
+    {
+      "lat": -26.189,
+      "lon": -58.2322,
+      "pasa": "Hay agua en casas",
+      "fecha": "2026-12-27",
+      "comentario": "En el barrio 12 de Octubre el riachito ya desbordó, agarró 3 casas, las cunetas llenas no corren, el agua comienza a subir por las calles."
     }
   ]
 }
