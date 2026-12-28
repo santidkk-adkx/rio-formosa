@@ -83,8 +83,8 @@ footer{color:var(--tinta3);font-size:13px;margin-top:18px;line-height:1.5}
   <p>Lluvia acumulada de 3 a 30 días en cuatro zonas de la cuenca (siete puntos entre Formosa y el Pantanal) y la lluvia pronosticada a 3 y 7 días.</p>
   <h3>Altura de hoy</h3>
   <p>La que muestra la página es la lectura de Prefectura, sin ajustes y con su hora. El modelo, en cambio, aprendió con el valor diario
-  que publica el INA y parte de ese valor. Cuando el INA todavía no cargó el día, lo estima sumándole a la lectura la diferencia mediana de los últimos
-  días. En la crecida de diciembre de 2026 el valor del INA en Formosa se parece a lo que Prefectura mide entre las 15 y las 20 h: mientras el río sube,
+  que publica el INA y parte de ese valor. Cuando el INA todavía no cargó el día, lo estima sumándole a la lectura lo que el río cambia desde esa hora hasta las 18,
+  al ritmo de las últimas 24 horas. En la crecida de diciembre de 2026 el valor del INA en Formosa se parece a lo que Prefectura mide entre las 15 y las 20 h: mientras el río sube,
   la lectura de las 6 h da unos 12 cm menos y la de las 9 h, unos 9.</p>
   <p>Una lectura de Formosa que se aparta más de 25 cm de lo esperable (la anterior más el ritmo de los últimos tres días) no se usa, y la página
   la muestra aparte con un aviso. Si falta la de hoy, el pronóstico parte del último día que la tiene. El cartel de récord sale solo de una lectura
@@ -140,7 +140,7 @@ footer{color:var(--tinta3);font-size:13px;margin-top:18px;line-height:1.5}
   </table></div>
   <p><b>En la crecida de diciembre de 2026 la confianza es menor</b>, porque el río sube como nunca en esos datos. Al repetir el
   cálculo con los días del 1 al 21 de diciembre (modelo entrenado hasta 2025, sin lluvia futura), a 8–12 días el río quedó
-  por encima del rango en 28 de 55 casos, cerca de la mitad, cuando se espera 1 de cada 10. El máximo esperado y las
+  por encima del rango en 60 de 90 casos, dos de cada tres, cuando se espera 1 de cada 10. El máximo esperado y las
   probabilidades pueden quedarse cortos.</p>
   <p>Estos porcentajes son del modelo propio, sin la combinación con el INA.</p>
   <h3>Limitaciones conocidas</h3>
