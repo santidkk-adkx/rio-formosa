@@ -145,6 +145,13 @@
       "pasa": "Hay agua en la calle",
       "fecha": "2026-12-28",
       "comentario": "En El Quebrachito sigue el agua, a una cuadra de la Av. 12 de Octubre. El punto es aproximado."
+    },
+    {
+      "lat": -26.1358,
+      "lon": -58.1889,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-28",
+      "comentario": "En Luján entra agua del riacho Formosa por la entrada de Juan Pablo II, al lado de la ruta 11. El punto marca el barrio, no el lugar."
     }
   ]
 }
