@@ -103,6 +103,27 @@
       "pasa": "Hay agua en casas",
       "fecha": "2026-12-27",
       "comentario": "En el barrio 12 de Octubre el riachito ya desbordó, agarró 3 casas, las cunetas llenas no corren, el agua comienza a subir por las calles."
+    },
+    {
+      "lat": -26.1625,
+      "lon": -58.2047,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-27",
+      "comentario": "El agua está a 60 cm de la barrera de San Juan 1. No dijo en qué parte: el punto es aproximado."
+    },
+    {
+      "lat": -26.1582,
+      "lon": -58.1922,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-27",
+      "comentario": "El barrio Facundo Quiroga está al límite y no tiene barreras. El punto marca el barrio, no el lugar."
+    },
+    {
+      "lat": -26.1762,
+      "lon": -58.166,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-27",
+      "comentario": "El agua ya está en el Paseo Ferroviario y pusieron tierra para frenarla. El punto es aproximado."
     }
   ]
 }
