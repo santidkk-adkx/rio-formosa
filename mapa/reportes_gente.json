@@ -138,6 +138,13 @@
       "pasa": "El agua está cerca, todavía no entró",
       "fecha": "2026-12-28",
       "comentario": "El agua está llegando al cementerio nuevo, el que no se inauguró, por la calle de Mojón. El punto es aproximado."
+    },
+    {
+      "lat": -26.1971,
+      "lon": -58.2249,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-28",
+      "comentario": "En El Quebrachito sigue el agua, a una cuadra de la Av. 12 de Octubre. El punto es aproximado."
     }
   ]
 }
