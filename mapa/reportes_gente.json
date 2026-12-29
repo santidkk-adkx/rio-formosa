@@ -191,6 +191,14 @@
       "lon": -58.2377,
       "pasa": "El agua está cerca, todavía no entró",
       "fecha": "2026-12-29"
+    },
+    {
+      "lat": -26.1383,
+      "lon": -58.1496,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-28",
+      "comentario": "En el barrio 6 de Enero volvió a rebalsar el agua, en la zona de la Av. Cánepa y el zanjón, según un video público y un vecino. El punto es aproximado.",
+      "enlace": "https://www.instagram.com/p/Dhg7LhdCjz1/"
     }
   ]
 }
