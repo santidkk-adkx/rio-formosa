@@ -1,7 +1,7 @@
 {
-  "fila": 17,
-  "marca": "29/12/2026 0:08:58",
-  "revisado": "2026-12-29T11:21Z",
+  "fila": 18,
+  "marca": "29/12/2026 16:36:28",
+  "revisado": "2026-12-29T23:22Z",
   "reportes": [
     {
       "lat": -26.129,
@@ -199,6 +199,13 @@
       "fecha": "2026-12-28",
       "comentario": "En el barrio 6 de Enero volvió a rebalsar el agua, en la zona de la Av. Cánepa y el zanjón, según un video público y un vecino. El punto es aproximado.",
       "enlace": "https://www.instagram.com/p/Dhg7LhdCjz1/"
+    },
+    {
+      "lat": -26.1948,
+      "lon": -58.1669,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-29",
+      "comentario": "Agua en la calle y en el patio de las casas, pero no ingresó a las viviendas."
     }
   ]
 }
