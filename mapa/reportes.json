@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-28T23:21Z",
+  "revisado": "2026-12-29T19:37Z",
   "reportes": [
     {
       "tipo": "inundado",
@@ -11,6 +11,47 @@
         { "medio": "Agenfor", "fecha": "2026-12-28", "url": "https://agenfor.com.ar/2026/12/vecinos-del-barrio-fachini-destacaron-el-rapido-accionar-de-vialidad-y-el-acompanamiento-del-gobierno-provincial/" },
         { "medio": "Diario Opinión", "fecha": "2026-12-28", "url": "https://www.diariopinion.com.ar/12329-se-rompio-una-barrera-de-contencion-en-el-barrio-fachini-y-provoco-el-anegamiento-de-decenas-de-viviendas" },
         { "medio": "Prensa Libre", "fecha": "2026-12-28", "url": "https://www.prensalibreformosa.com/41681-el-rio-paraguay-alcanzo-los-1032-metros-en-formosa-y-profundiza-la-emergencia-hidrica-en-numerosos-barrios-de-la-capital" }
+      ]
+    },
+    {
+      "tipo": "inundado",
+      "barrio": "6 de Enero",
+      "que": "La noche del lunes 28 desbordó el zanjón frente a la escuela 481 y quedaron viviendas anegadas; muchas familias se autoevacuaron.",
+      "causa": "Desborde del zanjón que separa el barrio de 8 de Octubre Bis, según La Mañana.",
+      "disputa": "El secretario de Obras Públicas municipal dijo el martes 29 a El Comercial que ahí hay problemas puntuales y que el agua empieza a retroceder por los canales.",
+      "fuentes": [
+        { "medio": "La Mañana", "fecha": "2026-12-29", "url": "https://www.instagram.com/p/DhiQNoKnl_x/" },
+        { "medio": "Prensa Libre", "fecha": "2026-12-29", "url": "https://www.prensalibreformosa.com/41698-estamos-con-el-agua-hasta-el-cuello-el-desgarrador-testimonio-de-una-vecina-del-barrio-6-de-enero-que-reclamo-la-presencia-de-insfran" },
+        { "medio": "El Comercial", "fecha": "2026-12-29", "url": "https://www.elcomercial.com.ar/59727-lluvias-y-crecida-en-formosa-en-la-mayoria-de-los-casos-dependemos-de-bombeo-dijo-norberto-jofre" }
+      ]
+    },
+    {
+      "tipo": "inundado",
+      "barrio": "8 de Octubre",
+      "que": "En el sector 8 de Octubre Bis, la noche del lunes 28 desbordó el zanjón frente a la escuela 481 y quedaron viviendas anegadas; muchas familias se autoevacuaron.",
+      "causa": "Desborde del zanjón que lo separa de 6 de Enero, según La Mañana.",
+      "fuentes": [
+        { "medio": "La Mañana", "fecha": "2026-12-29", "url": "https://www.instagram.com/p/DhiQNoKnl_x/" },
+        { "medio": "Diario Opinión", "fecha": "2026-12-28", "url": "https://www.diariopinion.com.ar/12325-el-rio-paraguay-alcanzo-los-1032-metros-en-formosa-y-agrava-la-emergencia-hidrica-en-numerosos-barrios" }
+      ]
+    },
+    {
+      "tipo": "inundado",
+      "barrio": "20 de Julio",
+      "que": "El martes 29, Prensa Libre publicó que numerosas familias tienen agua dentro de sus viviendas.",
+      "disputa": "El secretario de Obras Públicas municipal dijo el martes 29 a El Comercial que ahí hay problemas puntuales y que el agua empieza a retroceder por los canales.",
+      "fuentes": [
+        { "medio": "Prensa Libre", "fecha": "2026-12-29", "url": "https://www.prensalibreformosa.com/41698-estamos-con-el-agua-hasta-el-cuello-el-desgarrador-testimonio-de-una-vecina-del-barrio-6-de-enero-que-reclamo-la-presencia-de-insfran" },
+        { "medio": "El Comercial", "fecha": "2026-12-29", "url": "https://www.elcomercial.com.ar/59727-lluvias-y-crecida-en-formosa-en-la-mayoria-de-los-casos-dependemos-de-bombeo-dijo-norberto-jofre" }
+      ]
+    },
+    {
+      "tipo": "inundado",
+      "barrio": "San José Obrero",
+      "que": "El martes 29, Prensa Libre publicó que hay familias que dejan sus casas. La Mañana lo incluyó el lunes 28 en su mapa de barrios inundados, sin decir en qué calles.",
+      "fuentes": [
+        { "medio": "Prensa Libre", "fecha": "2026-12-29", "url": "https://www.prensalibreformosa.com/41700-vecinos-del-lote-4-refuerzan-las-defensas-advierten-sobre-el-funcionamiento-de-las-bombas-y-reclaman-custodia-policial-de-las-barreras" },
+        { "medio": "La Mañana", "fecha": "2026-12-28", "url": "https://www.instagram.com/p/DhhLXeehjSf/" }
       ]
     },
     {
@@ -27,9 +68,11 @@
     {
       "tipo": "inundado",
       "barrio": "Sagrado Corazón de María",
-      "que": "Calles con agua y familias con parte de sus pertenencias bajo agua.",
+      "que": "Calles con agua y familias con parte de sus pertenencias bajo agua. La Mañana lo incluyó el lunes 28 en su mapa de barrios inundados, sin decir en qué calles.",
       "causa": "Desborde del riacho El Pucú por la crecida del río.",
       "fuentes": [
+        { "medio": "Agenfor", "fecha": "2026-12-28", "url": "https://agenfor.com.ar/2026/12/trabajo-coordinado-en-la-ciudad-capital-para-asistir-a-los-damnificados-por-la-emergencia-hidrica/" },
+        { "medio": "La Mañana", "fecha": "2026-12-28", "url": "https://www.instagram.com/p/DhhLXeehjSf/" },
         { "medio": "Radio Uno Formosa", "fecha": "2026-12-24", "url": "https://www.instagram.com/p/DhVbwQYHovs/" },
         { "medio": "El Comercial", "fecha": "2026-12-24", "url": "https://www.elcomercial.com.ar/59624-desbordo-el-riacho-el-pucu-y-el-agua-avanzo-sobre-sagrado-corazon-hay-familias-con-sus-pertenencias-bajo-agua" }
       ]
@@ -37,9 +80,10 @@
     {
       "tipo": "inundado",
       "barrio": "Santa Rosa",
-      "que": "Detrás del Anfiteatro, del otro lado de la barrera: a mediados de diciembre unas diez familias ya tenían agua en sus casas. El 24 el barrio seguía en situación crítica.",
+      "que": "Detrás del Anfiteatro, del otro lado de la barrera: a mediados de diciembre unas diez familias ya tenían agua en sus casas. El 24 el barrio seguía en situación crítica. La Mañana lo incluyó el lunes 28 en su mapa de barrios inundados, sin decir en qué calles.",
       "causa": "Crecida del río.",
       "fuentes": [
+        { "medio": "La Mañana", "fecha": "2026-12-28", "url": "https://www.instagram.com/p/DhhLXeehjSf/" },
         { "medio": "Diario Opinión", "fecha": "2026-12-24", "url": "https://www.diariopinion.com.ar/12313-el-rio-paraguay-alcanzo-los-953-metros-en-formosa-y-el-ina-advierte-que-seguira-creciendo-por-dos-semanas" },
         { "medio": "El Monterizo", "fecha": "2026-12-16", "url": "https://elmonterizo.com/una-familia-lleva-tres-semanas-a-la-intemperie-frente-a-su-casa-inundada-nadie-nos-viene-a-hacer-caso" },
         { "medio": "El Comercial", "fecha": "2026-12-14", "url": "https://www.elcomercial.com.ar/59368-el-agua-ya-entro-a-las-casas-de-diez-familias-del-barrio-santa-rosa-hace-seis-dias-que-estamos-en-una-carpa" }
@@ -60,9 +104,11 @@
     {
       "tipo": "inundado",
       "barrio": "La Floresta",
-      "que": "El miércoles 23 el agua empezaba a cubrir la calle Andrés Chazarreta. El jueves 24 avanzaba sobre las viviendas y algunas familias se autoevacuaban. Según los vecinos, llegó a un tubo que pasa por debajo de la barrera.",
+      "que": "El miércoles 23 el agua empezaba a cubrir la calle Andrés Chazarreta. El jueves 24 avanzaba sobre las viviendas y algunas familias se autoevacuaban. Según los vecinos, llegó a un tubo que pasa por debajo de la barrera. La Mañana lo incluyó el lunes 28 en su mapa de barrios inundados, sin decir en qué calles.",
       "causa": "Desborde de los riachos, según La Mañana, con el río en crecida.",
       "fuentes": [
+        { "medio": "Agenfor", "fecha": "2026-12-28", "url": "https://agenfor.com.ar/2026/12/trabajo-coordinado-en-la-ciudad-capital-para-asistir-a-los-damnificados-por-la-emergencia-hidrica/" },
+        { "medio": "La Mañana", "fecha": "2026-12-28", "url": "https://www.instagram.com/p/DhhLXeehjSf/" },
         { "medio": "Diario Opinión", "fecha": "2026-12-24", "url": "https://www.diariopinion.com.ar/12313-el-rio-paraguay-alcanzo-los-953-metros-en-formosa-y-el-ina-advierte-que-seguira-creciendo-por-dos-semanas" },
         { "medio": "La Mañana", "fecha": "2026-12-23", "url": "https://www.instagram.com/reel/DhTKBZBgXqr/" }
       ]
@@ -82,9 +128,10 @@
     {
       "tipo": "inundado",
       "barrio": "Villa del Carmen",
-      "que": "El viernes 25 a la tarde el municipio evacuó a vecinos con sus vehículos. El barrio ahora se llama Virgen del Carmen, por ordenanza.",
+      "que": "El viernes 25 a la tarde el municipio evacuó a vecinos con sus vehículos. El barrio ahora se llama Virgen del Carmen, por ordenanza. La Mañana lo incluyó el lunes 28 en su mapa de barrios inundados, sin decir en qué calles.",
       "causa": "Desborde del riacho San Hilario, según Diario Opinión.",
       "fuentes": [
+        { "medio": "La Mañana", "fecha": "2026-12-28", "url": "https://www.instagram.com/p/DhhLXeehjSf/" },
         { "medio": "Diario Ahora Litoral", "fecha": "2026-12-25", "url": "https://www.instagram.com/p/DhY0IhDo-l3/" },
         { "medio": "Diario Opinión", "fecha": "2026-12-24", "url": "https://www.diariopinion.com.ar/12313-el-rio-paraguay-alcanzo-los-953-metros-en-formosa-y-el-ina-advierte-que-seguira-creciendo-por-dos-semanas" }
       ]
