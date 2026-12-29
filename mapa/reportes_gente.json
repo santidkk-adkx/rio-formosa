@@ -171,6 +171,20 @@
       "pasa": "Hay agua en la calle",
       "fecha": "2026-12-28",
       "comentario": "Sube desde el brazo del riacho Formosa y sube por esa calle; se necesita limpieza de desagües urgente."
+    },
+    {
+      "lat": -26.2037,
+      "lon": -58.2128,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-28",
+      "comentario": "En San Juan Bautista ya hay agua. No dijo en qué calle: el punto marca el barrio, no el lugar."
+    },
+    {
+      "lat": -26.1466,
+      "lon": -58.1539,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-27",
+      "comentario": "Al fondo de Eva Perón, el agua estaba a unos 500 m de la planta de Aguas de Formosa. El punto marca el barrio, no el lugar."
     }
   ]
 }
