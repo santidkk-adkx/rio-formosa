@@ -1,7 +1,7 @@
 {
-  "fila": 16,
-  "marca": "28/12/2026 19:19:05",
-  "revisado": "2026-12-28T23:21Z",
+  "fila": 17,
+  "marca": "29/12/2026 0:08:58",
+  "revisado": "2026-12-29T11:21Z",
   "reportes": [
     {
       "lat": -26.129,
@@ -185,6 +185,12 @@
       "pasa": "El agua está cerca, todavía no entró",
       "fecha": "2026-12-27",
       "comentario": "Al fondo de Eva Perón, el agua estaba a unos 500 m de la planta de Aguas de Formosa. El punto marca el barrio, no el lugar."
+    },
+    {
+      "lat": -26.1694,
+      "lon": -58.2377,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-29"
     }
   ]
 }
