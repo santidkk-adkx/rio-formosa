@@ -1,6 +1,26 @@
 {
-  "revisado": "2026-12-29T19:37Z",
+  "revisado": "2026-12-29T22:15Z",
   "reportes": [
+    {
+      "tipo": "inundado",
+      "barrio": "El Quebrachito",
+      "que": "El martes 29 los equipos municipales asistían y trasladaban a familias afectadas por la inundación. No se informó cuántas.",
+      "fuentes": [
+        { "medio": "Diario Ahora Litoral", "fecha": "2026-12-29", "url": "https://www.instagram.com/p/DhigchsGr5s/" },
+        { "medio": "El Comercial", "fecha": "2026-12-28", "url": "https://www.elcomercial.com.ar/59713-vecinos-afectados-por-las-inundaciones-cortaron-la-av-kirchner-a-la-altura-del-puente-del-riacho-el-pucu" }
+      ]
+    },
+    {
+      "tipo": "critico",
+      "punto": "B11",
+      "nombre": "Estación de bombeo Zambrini",
+      "que": "El martes 29 trabajaban para que la estación, que desagota la zona céntrica, no deje de funcionar: entraba agua por detrás de las máquinas. Las noticias no dicen que haya dejado de funcionar ni que haya agua en las casas. También cortaron el tránsito de la Av. Ribereña en los dos sentidos, a la altura de San Martín.",
+      "fuentes": [
+        { "medio": "El Comercial", "fecha": "2026-12-29", "url": "https://www.elcomercial.com.ar/59719-contrarreloj-intentan-evitar-el-colapso-de-la-estacion-de-bombeo-del-zambrini" },
+        { "medio": "Radio Uno Formosa", "fecha": "2026-12-29", "url": "https://www.instagram.com/p/DhiKuI1h4Mi/" },
+        { "medio": "Radio Uno Formosa", "fecha": "2026-12-29", "url": "https://www.instagram.com/p/DhiLKdtpsUt/" }
+      ]
+    },
     {
       "tipo": "inundado",
       "barrio": "Fachini",
