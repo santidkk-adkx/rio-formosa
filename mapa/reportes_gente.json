@@ -259,6 +259,20 @@
       "pasa": "Hay agua en la calle",
       "fecha": "2026-12-30",
       "comentario": "La avenida se ha inundado con la lluvia constante del mediodía hasta la noche. No es buena idea circular en el área con autos bajos."
+    },
+    {
+      "lat": -26.149,
+      "lon": -58.1983,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-30",
+      "comentario": "En Urbanización San Isidro el agua viene del fondo y de la entrada. No aclaró si ya llegó a las calles. El punto marca el barrio, no el lugar."
+    },
+    {
+      "lat": -26.163,
+      "lon": -58.2091,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-30",
+      "comentario": "En San Antonio el agua viene del riacho Formosa. No aclaró si ya llegó a las calles. El punto marca el barrio, no el lugar."
     }
   ]
 }
