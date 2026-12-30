@@ -206,6 +206,20 @@
       "pasa": "Hay agua en la calle",
       "fecha": "2026-12-29",
       "comentario": "Agua en la calle y en el patio de las casas, pero no ingresó a las viviendas."
+    },
+    {
+      "lat": -26.1591,
+      "lon": -58.1917,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-29",
+      "comentario": "En el Facundo Quiroga, según un vecino, el agua ya llegó a la cancha. El punto marca el barrio, no la cancha."
+    },
+    {
+      "lat": -26.1875,
+      "lon": -58.2253,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-29",
+      "comentario": "En el 12 de Octubre, zona de Pacífico Scozzina, según un vecino hay muchas familias afectadas. El punto es aproximado."
     }
   ]
 }
