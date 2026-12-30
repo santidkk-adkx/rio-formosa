@@ -18,12 +18,6 @@
       "comentario": "El agua de la calle que va para Mojón de Fierro llegó al cementerio del 8 de Marzo."
     },
     {
-      "lat": -26.158,
-      "lon": -58.177,
-      "pasa": "El agua está cerca, todavía no entró",
-      "fecha": "2026-12-26"
-    },
-    {
       "lat": -26.1953,
       "lon": -58.2321,
       "pasa": "El agua está cerca, todavía no entró",
@@ -273,6 +267,13 @@
       "pasa": "El agua está cerca, todavía no entró",
       "fecha": "2026-12-30",
       "comentario": "En San Antonio el agua viene del riacho Formosa. No aclaró si ya llegó a las calles. El punto marca el barrio, no el lugar."
+    },
+    {
+      "lat": -26.2095,
+      "lon": -58.2445,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-30",
+      "comentario": "La Nueva Formosa, sector C: el arroyo Frías está a nada de tapar la calle Uriburu, entre la 10 y la 24, donde hay viviendas. El punto es aproximado."
     }
   ]
 }
