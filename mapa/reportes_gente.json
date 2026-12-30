@@ -1,7 +1,7 @@
 {
-  "fila": 26,
-  "marca": "29/12/2026 23:50:36",
-  "revisado": "2026-12-30T05:21Z",
+  "fila": 30,
+  "marca": "30/12/2026 20:01:27",
+  "revisado": "2026-12-30T23:23Z",
   "reportes": [
     {
       "lat": -26.129,
@@ -239,6 +239,26 @@
       "lon": -58.1592,
       "pasa": "Se rompió o filtra una defensa",
       "fecha": "2026-12-29"
+    },
+    {
+      "lat": -26.1908,
+      "lon": -58.1618,
+      "pasa": "Hay agua en casas",
+      "fecha": "2026-12-30",
+      "comentario": "Está filtrando agua por las casas que se encuentran cerca de la Laguna de los Indios."
+    },
+    {
+      "lat": -26.1239,
+      "lon": -58.1495,
+      "pasa": "Hay agua en casas",
+      "fecha": "2026-12-30"
+    },
+    {
+      "lat": -26.2025,
+      "lon": -58.2106,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-30",
+      "comentario": "La avenida se ha inundado con la lluvia constante del mediodía hasta la noche. No es buena idea circular en el área con autos bajos."
     }
   ]
 }
