@@ -1,7 +1,7 @@
 {
-  "fila": 18,
-  "marca": "29/12/2026 16:36:28",
-  "revisado": "2026-12-29T23:22Z",
+  "fila": 26,
+  "marca": "29/12/2026 23:50:36",
+  "revisado": "2026-12-30T05:21Z",
   "reportes": [
     {
       "lat": -26.129,
@@ -220,6 +220,25 @@
       "pasa": "Hay agua en la calle",
       "fecha": "2026-12-29",
       "comentario": "En el 12 de Octubre, zona de Pacífico Scozzina, según un vecino hay muchas familias afectadas. El punto es aproximado."
+    },
+    {
+      "lat": -26.1652,
+      "lon": -58.2024,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-29"
+    },
+    {
+      "lat": -26.1959,
+      "lon": -58.2318,
+      "pasa": "Hay agua en casas",
+      "fecha": "2026-12-29",
+      "comentario": "Agua en las casas. Pasa la cintura."
+    },
+    {
+      "lat": -26.1588,
+      "lon": -58.1592,
+      "pasa": "Se rompió o filtra una defensa",
+      "fecha": "2026-12-29"
     }
   ]
 }
