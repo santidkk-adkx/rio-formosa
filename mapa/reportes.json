@@ -1,5 +1,5 @@
 {
-  "revisado": "2026-12-29T22:15Z",
+  "revisado": "2026-12-30T23:23Z",
   "reportes": [
     {
       "tipo": "inundado",
@@ -158,18 +158,6 @@
     },
     {
       "tipo": "lugar",
-      "nombre": "Av. Ribereña, tramo norte",
-      "lat": -26.158,
-      "lon": -58.15535,
-      "que": "Una foto que publicó el viernes 25 Diario Ahora Litoral muestra agua del río sobre parte de la calzada, contra el cordón; el resto se ve seco. Dos días antes, un video mostraba el agua al lado de la avenida, a entre 20 y 50 cm de llegar, a ojo. Es el tramo norte, entre el puente del riacho y Circuito Cinco; el punto exacto es aproximado. Hasta ahora lo publicó un solo medio.",
-      "modelo": "en ese tramo el agua pasaría la avenida con unos 9,9 metros en el puerto, y el viernes 25 a las 6 el río marcó 9,84: es compatible con la foto. Esa altura no está medida, se dedujo del video del 23.",
-      "fuentes": [
-        { "medio": "Diario Ahora Litoral", "fecha": "2026-12-25", "url": "https://www.instagram.com/p/DhX6SqtI3cD/" },
-        { "medio": "Instagram", "fecha": "2026-12-23", "url": "https://www.instagram.com/reel/DhTCoiAh9X8/" }
-      ]
-    },
-    {
-      "tipo": "lugar",
       "corte": true,
       "nombre": "Paseo Ferroviario",
       "lat": -26.1757,
@@ -178,53 +166,6 @@
       "modelo": "el terreno del paseo tiene partes bajas a unos 10,3 metros en el puerto y otras por encima de 11, y puede errar unos 40 cm. El domingo 27 a las 6 el río marcó 10,19. El mapa no tiene en cuenta la barrera nueva.",
       "fuentes": [
         { "medio": "El Comercial", "fecha": "2026-12-26", "url": "https://www.elcomercial.com.ar/59660-cortaron-el-paseo-ferroviario-y-el-agua-ya-cubre-gran-parte-de-la-avenida-riberena" }
-      ]
-    },
-    {
-      "tipo": "video",
-      "nombre": "Las Delicias, junto a la Av. Ribereña",
-      "lat": -26.1704,
-      "lon": -58.1668,
-      "que": "Un video público del viernes 25 muestra agua contra casas al pie de la Av. Ribereña. Dice que es el barrio Las Delicias. No queda claro de qué lado de la avenida están las casas ni de dónde viene el agua; el lugar exacto es aproximado.",
-      "modelo": "el río entraría a Las Delicias recién con unos 11,6 metros en el puerto, y el viernes 25 a las 12 marcó 9,88: no coincide con el video.",
-      "fuentes": [
-        { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhX799Cx4eS/" }
-      ]
-    },
-    {
-      "tipo": "video",
-      "nombre": "Canal de 8 de Octubre y 20 de Julio",
-      "lat": -26.134,
-      "lon": -58.149,
-      "que": "Tres videos públicos, de dos cuentas distintas, muestran agua en la zona, cerca de la escuela 481. El del jueves 24 a las 17 dice que el canal está al límite y que hay vecinos que se autoevacúan. Los del viernes 25 muestran una calle de tierra con agua en 8 de Octubre y, en otro, casillas y patios inundados. La descripción de este último dice 8 de Octubre Bis, pero el texto sobre el video dice Dalmacia. El lugar exacto es aproximado.",
-      "modelo": "el río entraría a 20 de Julio con unos 10,4 metros en el puerto y a 8 de Octubre con unos 11,5, y el viernes 25 a las 12 marcó 9,88: esta agua llegó antes de lo calculado. Puede venir del río por el canal o ser agua de lluvia; los videos no permiten saberlo.",
-      "fuentes": [
-        { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYRmf6xjl2/" },
-        { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYA7RTxDo0/" },
-        { "medio": "Instagram", "fecha": "2026-12-24", "url": "https://www.instagram.com/reel/DhWE6gAtW6_/" }
-      ]
-    },
-    {
-      "tipo": "video",
-      "nombre": "Entrada al barrio Laura Vicuña",
-      "lat": -26.205,
-      "lon": -58.2204,
-      "que": "Un video publicado el viernes 25 por un particular muestra agua que empieza a cubrir el borde de una calle de tierra. Dice que avanza sobre la entrada del barrio Laura Vicuña. No se ven casas con agua. No dice en qué calle es: el ícono marca el barrio, no el lugar exacto.",
-      "modelo": "el río entra a este barrio desde unos 7,4 metros en el puerto, y con los 9,88 del viernes 25 a las 12 cubriría cerca del 60 % del barrio. El video muestra agua, pero no alcanza para saber cuánta hay ni si es del río o de la lluvia.",
-      "fuentes": [
-        { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYQW8dE7Um/" }
-      ]
-    },
-    {
-      "tipo": "video",
-      "nombre": "San Juan Uno",
-      "lat": -26.1625,
-      "lon": -58.2005,
-      "que": "Un video público del viernes 25 muestra una calle cubierta de agua y vecinos caminando por ella. Dice que es el barrio San Juan Uno. El mismo día, otra cuenta pidió camionetas para ayudar a familias del barrio a sacar sus cosas. El sábado 26, un vecino contó en Instagram que el agua pasaba la barrera por una alcantarilla y que la taparon entre varios; está sin confirmar. El video no dice en qué calle es: el ícono marca el barrio San Juan del mapa, no el lugar exacto.",
-      "modelo": "el río entraría a San Juan con unos 10,5 metros en el puerto, y el viernes 25 a las 12 marcó 9,88: esta agua llegó antes de lo calculado. Una parte del barrio está más baja que el río y el mapa la da por protegida por la barrera: si una alcantarilla deja pasar el agua, se inunda antes. También puede ser lluvia acumulada. El mapa no calcula desagües ni bombas.",
-      "fuentes": [
-        { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYZNlsirsb/" },
-        { "medio": "Instagram", "fecha": "2026-12-25", "url": "https://www.instagram.com/reel/DhYa1f1uKWO/" }
       ]
     }
   ]
