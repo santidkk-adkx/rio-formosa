@@ -11,19 +11,6 @@
       "comentario": "Zona de La Celina, lote 67, al lado de Namqom: el agua se estanca porque un zanjón está cerrado."
     },
     {
-      "lat": -26.1304,
-      "lon": -58.139,
-      "pasa": "El agua está cerca, todavía no entró",
-      "fecha": "2026-12-26",
-      "comentario": "El agua de la calle que va para Mojón de Fierro llegó al cementerio del 8 de Marzo."
-    },
-    {
-      "lat": -26.1953,
-      "lon": -58.2321,
-      "pasa": "El agua está cerca, todavía no entró",
-      "fecha": "2026-12-26"
-    },
-    {
       "lat": -26.1584,
       "lon": -58.1947,
       "pasa": "Se rompió o filtra una defensa",
@@ -274,6 +261,20 @@
       "pasa": "El agua está cerca, todavía no entró",
       "fecha": "2026-12-30",
       "comentario": "La Nueva Formosa, sector C: el arroyo Frías está a nada de tapar la calle Uriburu, entre la 10 y la 24, donde hay viviendas. El punto es aproximado."
+    },
+    {
+      "lat": -26.1263,
+      "lon": -58.2305,
+      "pasa": "Hay agua en casas",
+      "fecha": "2026-12-30",
+      "comentario": "Un vecino avisó que hay casas evacuadas al fondo de Namqom y mandó fotos. El punto marca el sector, no una casa."
+    },
+    {
+      "lat": -26.1309,
+      "lon": -58.1661,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-30",
+      "comentario": "En 7 de Mayo ya hay agua en la última cuadra del barrio. No dijo en qué calle: el punto marca el barrio, no el lugar."
     }
   ]
 }
