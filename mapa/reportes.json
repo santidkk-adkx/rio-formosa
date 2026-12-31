@@ -1,6 +1,18 @@
 {
-  "revisado": "2026-12-30T23:23Z",
+  "revisado": "2026-12-31T23:23Z",
   "reportes": [
+    {
+      "tipo": "critico",
+      "punto": "B10-B",
+      "nombre": "Estación de bombeo San Agustín 2",
+      "que": "El martes 29 se filtró agua del río por un caño de desagote de la estación y numerosas familias se autoevacuaron por precaución. Vialidad Provincial dijo que controló gran parte del ingreso; según Prensa Libre (jueves 31), siguen los trabajos de sellado y la vigilancia.",
+      "disputa": "El miércoles 30, El Comercial publicó que la filtración estaba contenida y que la barrera ya no presentaba ingreso de agua.",
+      "fuentes": [
+        { "medio": "Prensa Libre", "fecha": "2026-12-31", "url": "https://www.prensalibreformosa.com/41723-san-agustin-tras-una-agotadora-jornada-para-contener-las-filtraciones-los-vecinos-enfrentan-la-dificil-decision-de-abandonar-sus-hogares", "cita": "controlar gran parte del ingreso de agua en la estación de bombeo San Agustín 2" },
+        { "medio": "Diario Opinión", "fecha": "2026-12-30", "url": "https://www.diariopinion.com.ar/12359-inundaciones-sin-limites-alerta-de-aislamiento-en-herradura-y-desesperado-operativo-en-el-barrio-san-agustin", "cita": "se filtraba por uno de los caños de desagote de la estación de bombeo de la zona" },
+        { "medio": "El Comercial", "fecha": "2026-12-30", "url": "https://www.elcomercial.com.ar/59759-barrio-san-agustin-contuvieron-la-filtracion-y-la-barrera-ya-no-presenta-ingreso-de-agua", "cita": "ya no presentaba ingreso de agua" }
+      ]
+    },
     {
       "tipo": "inundado",
       "barrio": "El Quebrachito",
@@ -35,9 +47,10 @@
     {
       "tipo": "inundado",
       "barrio": "6 de Enero",
-      "que": "La noche del lunes 28 desbordó el zanjón frente a la escuela 481 y quedaron viviendas anegadas; muchas familias se autoevacuaron. El martes 29, el secretario de Obras Públicas municipal nombró al barrio entre los afectados dentro del anillo de defensa, donde el agua retrocede por los canales.",
+      "que": "La noche del lunes 28 desbordó el zanjón frente a la escuela 481 y quedaron viviendas anegadas; muchas familias se autoevacuaron. El martes 29, el secretario de Obras Públicas municipal nombró al barrio entre los afectados dentro del anillo de defensa, donde el agua retrocede por los canales. El miércoles 30, Diario Opinión informó que seguían el avance del agua y las filtraciones.",
       "causa": "Desborde del zanjón que separa el barrio de 8 de Octubre Bis, según La Mañana.",
       "fuentes": [
+        { "medio": "Diario Opinión", "fecha": "2026-12-30", "url": "https://www.diariopinion.com.ar/12358-vecinos-no-estamos-en-contra-de-que-ayuden-a-la-gente-de-alberdi-pero-tambien-queremos-que-miren-a-su-propia-gente-asi-como-los-ayudan-a-ellos-que-nos-den-una-mano-a-nosotros-porque-tambien-estamos-sufriendo", "cita": "En el barrio 6 de Enero, el avance del agua, las filtraciones y las dificultades para resguardar las viviendas" },
         { "medio": "La Mañana", "fecha": "2026-12-29", "url": "https://www.instagram.com/p/DhiQNoKnl_x/" },
         { "medio": "Prensa Libre", "fecha": "2026-12-29", "url": "https://www.prensalibreformosa.com/41698-estamos-con-el-agua-hasta-el-cuello-el-desgarrador-testimonio-de-una-vecina-del-barrio-6-de-enero-que-reclamo-la-presencia-de-insfran" },
         { "medio": "El Comercial", "fecha": "2026-12-29", "url": "https://www.elcomercial.com.ar/59727-lluvias-y-crecida-en-formosa-en-la-mayoria-de-los-casos-dependemos-de-bombeo-dijo-norberto-jofre" }
@@ -56,8 +69,9 @@
     {
       "tipo": "inundado",
       "barrio": "20 de Julio",
-      "que": "El martes 29, Prensa Libre publicó que numerosas familias tienen agua dentro de sus viviendas. Ese día, el secretario de Obras Públicas municipal nombró al barrio entre los afectados dentro del anillo de defensa, donde el agua retrocede por los canales.",
+      "que": "El martes 29, Prensa Libre publicó que numerosas familias tienen agua dentro de sus viviendas. Ese día, el secretario de Obras Públicas municipal nombró al barrio entre los afectados dentro del anillo de defensa, donde el agua retrocede por los canales. El miércoles 30, una vecina dijo a Diario Opinión que hay numerosas familias con agua en sus casas.",
       "fuentes": [
+        { "medio": "Diario Opinión", "fecha": "2026-12-30", "url": "https://www.diariopinion.com.ar/12358-vecinos-no-estamos-en-contra-de-que-ayuden-a-la-gente-de-alberdi-pero-tambien-queremos-que-miren-a-su-propia-gente-asi-como-los-ayudan-a-ellos-que-nos-den-una-mano-a-nosotros-porque-tambien-estamos-sufriendo", "cita": "tienen agua dentro de sus domicilios y realizan esfuerzos para frenar su avance" },
         { "medio": "Prensa Libre", "fecha": "2026-12-29", "url": "https://www.prensalibreformosa.com/41698-estamos-con-el-agua-hasta-el-cuello-el-desgarrador-testimonio-de-una-vecina-del-barrio-6-de-enero-que-reclamo-la-presencia-de-insfran" },
         { "medio": "El Comercial", "fecha": "2026-12-29", "url": "https://www.elcomercial.com.ar/59727-lluvias-y-crecida-en-formosa-en-la-mayoria-de-los-casos-dependemos-de-bombeo-dijo-norberto-jofre" }
       ]
