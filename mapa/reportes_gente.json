@@ -17,11 +17,11 @@
       "fecha": "2026-12-27"
     },
     {
-      "lat": -26.12,
-      "lon": -58.2228,
+      "lat": -26.125,
+      "lon": -58.2316,
       "pasa": "Hay agua en casas",
       "fecha": "2026-12-27",
-      "comentario": "En Namqom hay partes bajo agua y en una casa llega a las rodillas. No dijo en qué calle: el punto marca el barrio, no el lugar."
+      "comentario": "En Namqom hay partes bajo agua y en una casa llega a las rodillas. No dijo en qué calle: el punto está en la parte del barrio donde el mapa calcula agua."
     },
     {
       "lat": -26.2007,
@@ -271,11 +271,11 @@
       "confirmado": true
     },
     {
-      "lat": -26.1309,
-      "lon": -58.1661,
+      "lat": -26.1294,
+      "lon": -58.168,
       "pasa": "Hay agua en la calle",
       "fecha": "2026-12-30",
-      "comentario": "En 7 de Mayo ya hay agua en la última cuadra del barrio. No dijo en qué calle: el punto marca el barrio, no el lugar."
+      "comentario": "En 7 de Mayo ya hay agua en la última cuadra del barrio. No dijo en qué calle: el punto está en la parte del barrio donde el mapa calcula agua."
     }
   ]
 }
