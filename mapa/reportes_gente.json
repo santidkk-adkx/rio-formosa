@@ -1,15 +1,8 @@
 {
-  "fila": 30,
-  "marca": "30/12/2026 20:01:27",
-  "revisado": "2026-12-30T23:23Z",
+  "fila": 34,
+  "marca": "31/12/2026 1:24:43",
+  "revisado": "2026-12-31T05:21Z",
   "reportes": [
-    {
-      "lat": -26.129,
-      "lon": -58.219,
-      "pasa": "No anda una bomba o un desagüe",
-      "fecha": "2026-12-26",
-      "comentario": "Zona de La Celina, lote 67, al lado de Namqom: el agua se estanca porque un zanjón está cerrado."
-    },
     {
       "lat": -26.1584,
       "lon": -58.1947,
@@ -276,6 +269,13 @@
       "pasa": "Hay agua en la calle",
       "fecha": "2026-12-30",
       "comentario": "En 7 de Mayo ya hay agua en la última cuadra del barrio. No dijo en qué calle: el punto está en la parte del barrio donde el mapa calcula agua."
+    },
+    {
+      "lat": -26.2042,
+      "lon": -58.1979,
+      "pasa": "Hay agua en casas",
+      "fecha": "2026-12-30",
+      "comentario": "Hay agua en varias calles y casas con agua, a diferencia del día de ayer."
     }
   ]
 }
