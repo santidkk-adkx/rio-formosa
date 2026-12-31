@@ -38,13 +38,6 @@
       "comentario": "En Lote 4 no hay agua. No dijo en qué parte: el punto marca el barrio, no el lugar."
     },
     {
-      "lat": -26.1968,
-      "lon": -58.1692,
-      "pasa": "Dicen que acá no hay agua",
-      "fecha": "2026-12-27",
-      "comentario": "En San José Obrero, al lado de la bomba, no está inundado. El punto es aproximado."
-    },
-    {
       "lat": -26.1291,
       "lon": -58.1379,
       "pasa": "Hay agua en la calle",
@@ -276,6 +269,13 @@
       "pasa": "Hay agua en casas",
       "fecha": "2026-12-30",
       "comentario": "Hay agua en varias calles y casas con agua, a diferencia del día de ayer."
+    },
+    {
+      "lat": -26.1992,
+      "lon": -58.1686,
+      "pasa": "Se rompió o filtra una defensa",
+      "fecha": "2026-12-31",
+      "comentario": "En San José Obrero. La Mañana y Diario Ahora Litoral informaron el 30/12 una filtración en la barrera del barrio y trabajos para frenarla. No dicen que haya entrado agua a las casas."
     }
   ]
 }

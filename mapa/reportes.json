@@ -14,11 +14,10 @@
       "tipo": "critico",
       "punto": "B11",
       "nombre": "Estación de bombeo Zambrini",
-      "que": "El martes 29 trabajaban para que la estación, que desagota la zona céntrica, no deje de funcionar: entraba agua por detrás de las máquinas. Las noticias no dicen que haya dejado de funcionar ni que haya agua en las casas. También cortaron el tránsito de la Av. Ribereña en los dos sentidos, a la altura de San Martín.",
+      "que": "El miércoles 30 la bomba no estaba funcionando, por los trabajos de refuerzo en el lugar, según El Comercial. Desde la noche anterior filtraba agua del río hacia la calle San Martín, donde llegaba al cordón. La Av. Ribereña estaba cortada a esa altura. Las notas no dicen que haya agua en las casas.",
       "fuentes": [
-        { "medio": "El Comercial", "fecha": "2026-12-29", "url": "https://www.elcomercial.com.ar/59719-contrarreloj-intentan-evitar-el-colapso-de-la-estacion-de-bombeo-del-zambrini" },
-        { "medio": "Radio Uno Formosa", "fecha": "2026-12-29", "url": "https://www.instagram.com/p/DhiKuI1h4Mi/" },
-        { "medio": "Radio Uno Formosa", "fecha": "2026-12-29", "url": "https://www.instagram.com/p/DhiLKdtpsUt/" }
+        { "medio": "El Comercial", "fecha": "2026-12-30", "url": "https://www.elcomercial.com.ar/59765-el-rio-llega-al-cordon-en-la-san-martin-y-la-estacion-no-bombea-por-trabajos-de-refaccion", "cita": "El agua alcanzaba el cordón de San Martín" },
+        { "medio": "Radio Uno Formosa", "fecha": "2026-12-30", "url": "https://www.instagram.com/p/DhlCVAax95k/", "cita": "se registra una filtración de agua del río hacia la calle San Martín reportada desde la noche anterior" }
       ]
     },
     {
@@ -74,17 +73,6 @@
     },
     {
       "tipo": "inundado",
-      "barrio": "Bernardino Rivadavia (Lote 4)",
-      "que": "Viviendas con agua y familias que tuvieron que salir, cerca de la Laguna de los Indios.",
-      "causa": "Desborde de la laguna, según El Comercial; crecida del río, según un vecino en El Monterizo.",
-      "fuentes": [
-        { "medio": "El Comercial", "fecha": "2026-12-26", "url": "https://www.elcomercial.com.ar/59661-el-rio-paraguay-llego-a-los-1014-metros-y-mantiene-en-alerta-a-numerosos-barrios-de-formosa" },
-        { "medio": "El Monterizo", "fecha": "2026-12-22", "url": "https://elmonterizo.com/vecinos-del-lote-4-se-organizan-solos-piden-abrir-escuelas-y-advierten-que-el-rio-sigue-subiendo" },
-        { "medio": "El Comercial", "fecha": "2026-12-21", "url": "https://www.elcomercial.com.ar/59537-inundaciones-en-formosa-vecinos-de-lote-4-y-san-jose-obrero-siguen-afectados-por-el-avance-del-agua-y-reclaman-respuestas" }
-      ]
-    },
-    {
-      "tipo": "inundado",
       "barrio": "Sagrado Corazón de María",
       "que": "Calles con agua y familias con parte de sus pertenencias bajo agua. La Mañana lo incluyó el martes 29 en su mapa de barrios inundados, sin decir en qué calles.",
       "causa": "Desborde del riacho El Pucú por la crecida del río.",
@@ -110,18 +98,6 @@
     },
     {
       "tipo": "inundado",
-      "barrio": "El Porvenir",
-      "que": "Zona de las ladrillerías: a mediados de diciembre unas 18 familias dejaban sus casas o sacaban sus cosas por el agua, según vecinos. El sábado 26 había una escuela y varias ladrillerías bajo agua.",
-      "causa": "Crecida del río.",
-      "fuentes": [
-        { "medio": "El Comercial", "fecha": "2026-12-26", "url": "https://www.elcomercial.com.ar/59661-el-rio-paraguay-llego-a-los-1014-metros-y-mantiene-en-alerta-a-numerosos-barrios-de-formosa" },
-        { "medio": "Diario Opinión", "fecha": "2026-12-24", "url": "https://www.diariopinion.com.ar/12313-el-rio-paraguay-alcanzo-los-953-metros-en-formosa-y-el-ina-advierte-que-seguira-creciendo-por-dos-semanas" },
-        { "medio": "Diario Opinión", "fecha": "2026-12-16", "url": "https://www.diariopinion.com.ar/12246-vecinos-inundados-a-mi-me-ofrecieron-unas-20-chapas-de-carton-que-hago-con-eso-vivo-con-mi-hijo-y-no-vamos-a-entrar-los-dos-en-una-piecita-de-dos-por-dos" },
-        { "medio": "Prensa Libre", "fecha": "2026-12-16", "url": "https://www.prensalibreformosa.com/41618-el-drama-de-las-familias-inundadas-en-formosa-hace-tres-semanas-que-el-agua-entro-a-mi-casa-y-nadie-nos-viene-a-hacer-caso" }
-      ]
-    },
-    {
-      "tipo": "inundado",
       "barrio": "La Floresta",
       "que": "El miércoles 23 el agua empezaba a cubrir la calle Andrés Chazarreta. El jueves 24 avanzaba sobre las viviendas y algunas familias se autoevacuaban. Según los vecinos, llegó a un tubo que pasa por debajo de la barrera. La Mañana lo incluyó el martes 29 en su mapa de barrios inundados, sin decir en qué calles.",
       "causa": "Desborde de los riachos, según La Mañana, con el río en crecida.",
@@ -134,18 +110,6 @@
     },
     {
       "tipo": "inundado",
-      "barrio": "El Palomar",
-      "que": "El viernes 25 el agua había entrado en viviendas, sobre todo en calles cercanas al riacho, y varias familias fueron evacuadas. A mediados de diciembre ya había casas con agua.",
-      "causa": "El riacho no puede desaguar en el río Paraguay porque el río está alto.",
-      "fuentes": [
-        { "medio": "El Comercial", "fecha": "2026-12-26", "url": "https://www.elcomercial.com.ar/59661-el-rio-paraguay-llego-a-los-1014-metros-y-mantiene-en-alerta-a-numerosos-barrios-de-formosa" },
-        { "medio": "El Monterizo", "fecha": "2026-12-25", "url": "https://elmonterizo.com/el-palomar-casas-bajo-el-agua-y-sin-luz-vecinos-hartos-quemaron-cubiertas" },
-        { "medio": "El Comercial", "fecha": "2026-12-25", "url": "https://www.elcomercial.com.ar/59634-el-agua-avanzo-sobre-el-barrio-el-palomar-y-varias-familias-debieron-ser-evacuadas" },
-        { "medio": "Diario Opinión", "fecha": "2026-12-16", "url": "https://www.diariopinion.com.ar/12246-vecinos-inundados-a-mi-me-ofrecieron-unas-20-chapas-de-carton-que-hago-con-eso-vivo-con-mi-hijo-y-no-vamos-a-entrar-los-dos-en-una-piecita-de-dos-por-dos" }
-      ]
-    },
-    {
-      "tipo": "inundado",
       "barrio": "Villa del Carmen",
       "que": "El viernes 25 a la tarde el municipio evacuó a vecinos con sus vehículos. El barrio ahora se llama Virgen del Carmen, por ordenanza. La Mañana lo incluyó el martes 29 en su mapa de barrios inundados, sin decir en qué calles. Prensa Libre lo nombró el lunes 28 entre los sectores afectados, sin dar detalles.",
       "causa": "Desborde del riacho San Hilario, según Diario Opinión.",
@@ -154,18 +118,6 @@
         { "medio": "Prensa Libre", "fecha": "2026-12-28", "url": "https://www.prensalibreformosa.com/41681-el-rio-paraguay-alcanzo-los-1032-metros-en-formosa-y-profundiza-la-emergencia-hidrica-en-numerosos-barrios-de-la-capital" },
         { "medio": "Diario Ahora Litoral", "fecha": "2026-12-25", "url": "https://www.instagram.com/p/DhY0IhDo-l3/" },
         { "medio": "Diario Opinión", "fecha": "2026-12-24", "url": "https://www.diariopinion.com.ar/12313-el-rio-paraguay-alcanzo-los-953-metros-en-formosa-y-el-ina-advierte-que-seguira-creciendo-por-dos-semanas" }
-      ]
-    },
-    {
-      "tipo": "lugar",
-      "corte": true,
-      "nombre": "Paseo Ferroviario",
-      "lat": -26.1757,
-      "lon": -58.1664,
-      "que": "El sábado 26 cortaron el tránsito y empezaron a armar una barrera de contención al final de la calle Corrientes, en el acceso al paseo, porque el agua está cerca. La nota no dice que el agua haya llegado al paseo. El punto es aproximado.",
-      "modelo": "el terreno del paseo tiene partes bajas a unos 10,3 metros en el puerto y otras por encima de 11, y puede errar unos 40 cm. El domingo 27 a las 6 el río marcó 10,19. El mapa no tiene en cuenta la barrera nueva.",
-      "fuentes": [
-        { "medio": "El Comercial", "fecha": "2026-12-26", "url": "https://www.elcomercial.com.ar/59660-cortaron-el-paseo-ferroviario-y-el-agua-ya-cubre-gran-parte-de-la-avenida-riberena" }
       ]
     }
   ]
