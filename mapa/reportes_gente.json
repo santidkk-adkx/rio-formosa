@@ -267,7 +267,8 @@
       "lon": -58.2305,
       "pasa": "Hay agua en casas",
       "fecha": "2026-12-30",
-      "comentario": "Un vecino avisó que hay casas evacuadas al fondo de Namqom y mandó fotos. El punto marca el sector, no una casa."
+      "comentario": "Hay agua y casas evacuadas al fondo de Namqom. El punto marca el sector, no una casa.",
+      "confirmado": true
     },
     {
       "lat": -26.1309,
