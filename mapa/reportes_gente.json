@@ -1,103 +1,14 @@
 {
   "fila": 34,
   "marca": "31/12/2026 1:24:43",
-  "revisado": "2026-12-31T05:21Z",
+  "revisado": "2027-01-01T05:21Z",
   "reportes": [
-    {
-      "lat": -26.1584,
-      "lon": -58.1947,
-      "pasa": "Se rompió o filtra una defensa",
-      "fecha": "2026-12-27"
-    },
-    {
-      "lat": -26.125,
-      "lon": -58.2316,
-      "pasa": "Hay agua en casas",
-      "fecha": "2026-12-27",
-      "comentario": "En Namqom hay partes bajo agua y en una casa llega a las rodillas. No dijo en qué calle: el punto está en la parte del barrio donde el mapa calcula agua."
-    },
     {
       "lat": -26.2007,
       "lon": -58.2247,
       "pasa": "Hay agua en la calle",
       "fecha": "2026-12-30",
       "comentario": "El Pucú desbordó en la zona de Av. Los Pumas y el agua avanza: va casi 5 cuadras hacia La Nueva Formosa, según un vecino. El punto es aproximado."
-    },
-    {
-      "lat": -26.1967,
-      "lon": -58.2243,
-      "pasa": "Hay agua en la calle",
-      "fecha": "2026-12-27",
-      "comentario": "En El Quebrachito entró el agua, hay gente que se está yendo y refuerzan la barrera a la altura de Maipú. El punto es aproximado."
-    },
-    {
-      "lat": -26.2004,
-      "lon": -58.1575,
-      "pasa": "Dicen que acá no hay agua",
-      "fecha": "2026-12-27",
-      "comentario": "En Lote 4 no hay agua. No dijo en qué parte: el punto marca el barrio, no el lugar."
-    },
-    {
-      "lat": -26.1291,
-      "lon": -58.1379,
-      "pasa": "Hay agua en la calle",
-      "fecha": "2026-12-27"
-    },
-    {
-      "lat": -26.2068,
-      "lon": -58.1655,
-      "pasa": "Se rompió o filtra una defensa",
-      "fecha": "2026-12-27",
-      "comentario": "Está entrando en la planta de tratamiento de aguas grises."
-    },
-    {
-      "lat": -26.2084,
-      "lon": -58.1646,
-      "pasa": "El agua está cerca, todavía no entró",
-      "fecha": "2026-12-27",
-      "comentario": "Entró en la planta y la barrera está baja en ese punto."
-    },
-    {
-      "lat": -26.2076,
-      "lon": -58.1662,
-      "pasa": "Se rompió o filtra una defensa",
-      "fecha": "2026-12-27",
-      "comentario": "Está filtrando agua en la planta potabilizadora, entra por el drenaje."
-    },
-    {
-      "lat": -26.189,
-      "lon": -58.2322,
-      "pasa": "Hay agua en casas",
-      "fecha": "2026-12-27",
-      "comentario": "En el barrio 12 de Octubre el riachito ya desbordó, agarró 3 casas, las cunetas llenas no corren, el agua comienza a subir por las calles."
-    },
-    {
-      "lat": -26.1625,
-      "lon": -58.2047,
-      "pasa": "El agua está cerca, todavía no entró",
-      "fecha": "2026-12-27",
-      "comentario": "El agua está a 60 cm de la barrera de San Juan 1. No dijo en qué parte: el punto es aproximado."
-    },
-    {
-      "lat": -26.1582,
-      "lon": -58.1922,
-      "pasa": "El agua está cerca, todavía no entró",
-      "fecha": "2026-12-27",
-      "comentario": "El barrio Facundo Quiroga está al límite y no tiene barreras. El punto marca el barrio, no el lugar."
-    },
-    {
-      "lat": -26.1762,
-      "lon": -58.166,
-      "pasa": "Hay agua en la calle",
-      "fecha": "2026-12-27",
-      "comentario": "El agua ya está en el Paseo Ferroviario y pusieron tierra para frenarla. El punto es aproximado."
-    },
-    {
-      "lat": -26.138,
-      "lon": -58.1493,
-      "pasa": "El agua ya bajó",
-      "fecha": "2026-12-27",
-      "comentario": "En Cánepa y San Juan, entre el 6 de Enero y el 8 de Octubre, el agua se retiró de un día al otro. El punto es aproximado."
     },
     {
       "lat": -26.1315,
@@ -145,13 +56,6 @@
       "pasa": "Hay agua en la calle",
       "fecha": "2026-12-28",
       "comentario": "En San Juan Bautista ya hay agua. No dijo en qué calle: el punto marca el barrio, no el lugar."
-    },
-    {
-      "lat": -26.1466,
-      "lon": -58.1539,
-      "pasa": "El agua está cerca, todavía no entró",
-      "fecha": "2026-12-27",
-      "comentario": "Al fondo de Eva Perón, el agua estaba a unos 500 m de la planta de Aguas de Formosa. El punto marca el barrio, no el lugar."
     },
     {
       "lat": -26.1694,
