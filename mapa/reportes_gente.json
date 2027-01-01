@@ -194,6 +194,13 @@
       "pasa": "Hay agua en casas",
       "fecha": "2026-12-31",
       "comentario": "Un vecino avisó presencia de agua en el 12 de Octubre. No quedó claro hasta dónde llegó."
+    },
+    {
+      "lat": -26.1355,
+      "lon": -58.1493,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2026-12-31",
+      "comentario": "Por la calle 263 el agua pasó la Av. Cánepa y estaba casi en Guastalla. Los vecinos pusieron una barricada para los autos. El vecino cree que fue por la lluvia. Punto aproximado."
     }
   ]
 }
