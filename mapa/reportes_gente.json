@@ -1,7 +1,7 @@
 {
   "fila": 34,
   "marca": "31/12/2026 1:24:43",
-  "revisado": "2027-01-01T05:21Z",
+  "revisado": "2027-01-01T15:07Z",
   "reportes": [
     {
       "lat": -26.2007,
@@ -187,6 +187,13 @@
       "pasa": "El agua está cerca, todavía no entró",
       "fecha": "2026-12-31",
       "comentario": "En el 8 de Marzo el agua está a 2 cuadras. Hay dos barrios con ese nombre y no aclaró cuál: lo pusimos en el de Circuito Cinco, donde el mapa calcula agua más cerca."
+    },
+    {
+      "lat": -26.1867,
+      "lon": -58.233,
+      "pasa": "Hay agua en casas",
+      "fecha": "2026-12-31",
+      "comentario": "Un vecino avisó presencia de agua en el 12 de Octubre. No quedó claro hasta dónde llegó."
     }
   ]
 }
