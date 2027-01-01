@@ -1,7 +1,7 @@
 {
-  "fila": 35,
-  "marca": "1/1/2027 11:57:02",
-  "revisado": "2027-01-01T17:21Z",
+  "fila": 40,
+  "marca": "1/1/2027 19:20:56",
+  "revisado": "2027-01-01T23:23Z",
   "reportes": [
     {
       "lat": -26.2007,
@@ -201,6 +201,26 @@
       "pasa": "Hay agua en la calle",
       "fecha": "2026-12-31",
       "comentario": "Por la calle 263 el agua pasó la Av. Cánepa y estaba casi en Guastalla. Los vecinos pusieron una barricada para los autos. El vecino cree que fue por la lluvia. Punto aproximado."
+    },
+    {
+      "lat": -26.1862,
+      "lon": -58.232,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2027-01-01"
+    },
+    {
+      "lat": -26.1579,
+      "lon": -58.1922,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2027-01-01",
+      "comentario": "El agua inundó espacios verdes frente al barrio. Trabajadores de Vialidad montaron una defensa de tierra que contiene el agua de la cancha del club Facundo Quiroga."
+    },
+    {
+      "lat": -26.1922,
+      "lon": -58.2318,
+      "pasa": "Hay agua en casas",
+      "fecha": "2027-01-01",
+      "comentario": "El agua llegó hasta Coronel Bogado y 5°. Calle Escozina."
     }
   ]
 }
