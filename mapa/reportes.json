@@ -1,6 +1,17 @@
 {
-  "revisado": "2026-12-31T23:23Z",
+  "revisado": "2027-01-01T23:23Z",
   "reportes": [
+    {
+      "tipo": "inundado",
+      "barrio": "El Porvenir",
+      "que": "Zona ladrillera: el jueves 31, El Comercial publicó que el agua tapó unas nueve cuadras del acceso y que varias familias desarmaban sus casillas y sacaban sus cosas, algunas en canoa. A mediados de diciembre, 18 o 19 familias ya habían dejado sus casas, según una vecina.",
+      "causa": "Desborde del riacho Formosa.",
+      "fuentes": [
+        { "medio": "El Comercial", "fecha": "2026-12-31", "url": "https://www.elcomercial.com.ar/59786-ya-no-sabemos-que-vamos-a-hacer-familias-de-el-porvenir-evacuan-a-pie-y-en-canoa-en-zona-ladrillera", "cita": "La crecida del riacho Formosa anegó unas nueve cuadras" },
+        { "medio": "Diario Opinión", "fecha": "2026-12-28", "url": "https://www.diariopinion.com.ar/12325-el-rio-paraguay-alcanzo-los-1032-metros-en-formosa-y-agrava-la-emergencia-hidrica-en-numerosos-barrios", "cita": "En El Porvenir, el desborde del riacho Formosa provocó complicaciones en el sector de las ladrillerías" },
+        { "medio": "Diario Opinión", "fecha": "2026-12-16", "url": "https://www.diariopinion.com.ar/12246-vecinos-inundados-a-mi-me-ofrecieron-unas-20-chapas-de-carton-que-hago-con-eso-vivo-con-mi-hijo-y-no-vamos-a-entrar-los-dos-en-una-piecita-de-dos-por-dos", "cita": "alrededor de 18 o 19 familias ya debieron dejar sus casas" }
+      ]
+    },
     {
       "tipo": "critico",
       "punto": "B10-B",
@@ -47,9 +58,10 @@
     {
       "tipo": "inundado",
       "barrio": "6 de Enero",
-      "que": "La noche del lunes 28 desbordó el zanjón frente a la escuela 481 y quedaron viviendas anegadas; muchas familias se autoevacuaron. El martes 29, el secretario de Obras Públicas municipal nombró al barrio entre los afectados dentro del anillo de defensa, donde el agua retrocede por los canales. El miércoles 30, Diario Opinión informó que seguían el avance del agua y las filtraciones.",
+      "que": "La noche del lunes 28 desbordó el zanjón frente a la escuela 481 y quedaron viviendas anegadas; muchas familias se autoevacuaron. El martes 29, el secretario de Obras Públicas municipal nombró al barrio entre los afectados dentro del anillo de defensa, donde el agua retrocede por los canales. El miércoles 30, Diario Opinión informó que seguían el avance del agua y las filtraciones. El jueves 31, El Monterizo publicó que muchas familias se preparaban para dejar sus casas.",
       "causa": "Desborde del zanjón que separa el barrio de 8 de Octubre Bis, según La Mañana.",
       "fuentes": [
+        { "medio": "El Monterizo", "fecha": "2026-12-31", "url": "https://elmonterizo.com/vecinos-de-tres-barrios-de-formosa-sin-luz-en-plena-inundacion-la-dramatica-advertencia-de-una-vecina", "cita": "muchas familias deben juntar sus pertenencias y prepararse para dejar sus casas ante el avance del agua" },
         { "medio": "Diario Opinión", "fecha": "2026-12-30", "url": "https://www.diariopinion.com.ar/12358-vecinos-no-estamos-en-contra-de-que-ayuden-a-la-gente-de-alberdi-pero-tambien-queremos-que-miren-a-su-propia-gente-asi-como-los-ayudan-a-ellos-que-nos-den-una-mano-a-nosotros-porque-tambien-estamos-sufriendo", "cita": "En el barrio 6 de Enero, el avance del agua, las filtraciones y las dificultades para resguardar las viviendas" },
         { "medio": "La Mañana", "fecha": "2026-12-29", "url": "https://www.instagram.com/p/DhiQNoKnl_x/" },
         { "medio": "Prensa Libre", "fecha": "2026-12-29", "url": "https://www.prensalibreformosa.com/41698-estamos-con-el-agua-hasta-el-cuello-el-desgarrador-testimonio-de-una-vecina-del-barrio-6-de-enero-que-reclamo-la-presencia-de-insfran" },
