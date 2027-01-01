@@ -180,6 +180,13 @@
       "pasa": "Se rompió o filtra una defensa",
       "fecha": "2026-12-31",
       "comentario": "En San José Obrero. La Mañana y Diario Ahora Litoral informaron el 30/12 una filtración en la barrera del barrio y trabajos para frenarla. No dicen que haya entrado agua a las casas."
+    },
+    {
+      "lat": -26.1306,
+      "lon": -58.1385,
+      "pasa": "El agua está cerca, todavía no entró",
+      "fecha": "2026-12-31",
+      "comentario": "En el 8 de Marzo el agua está a 2 cuadras. Hay dos barrios con ese nombre y no aclaró cuál: lo pusimos en el de Circuito Cinco, donde el mapa calcula agua más cerca."
     }
   ]
 }
