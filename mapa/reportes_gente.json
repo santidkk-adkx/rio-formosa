@@ -1,7 +1,7 @@
 {
-  "fila": 40,
-  "marca": "1/1/2027 19:20:56",
-  "revisado": "2027-01-01T23:23Z",
+  "fila": 41,
+  "marca": "1/1/2027 20:25:59",
+  "revisado": "2027-01-02T05:21Z",
   "reportes": [
     {
       "lat": -26.2007,
@@ -11,65 +11,10 @@
       "comentario": "El Pucú desbordó en la zona de Av. Los Pumas y el agua avanza: va casi 5 cuadras hacia La Nueva Formosa, según un vecino. El punto es aproximado."
     },
     {
-      "lat": -26.1315,
-      "lon": -58.1396,
-      "pasa": "El agua está cerca, todavía no entró",
-      "fecha": "2026-12-28",
-      "comentario": "El agua está llegando al cementerio nuevo, el que no se inauguró, por la calle de Mojón. El punto es aproximado."
-    },
-    {
-      "lat": -26.1971,
-      "lon": -58.2249,
-      "pasa": "Hay agua en la calle",
-      "fecha": "2026-12-28",
-      "comentario": "En El Quebrachito sigue el agua, a una cuadra de la Av. 12 de Octubre. El punto es aproximado."
-    },
-    {
-      "lat": -26.1417,
-      "lon": -58.1924,
-      "pasa": "Hay agua en la calle",
-      "fecha": "2026-12-28",
-      "comentario": "En Luján entra agua del riacho Formosa por la entrada de Juan Pablo II, al lado de la ruta 11. El punto es aproximado."
-    },
-    {
-      "lat": -26.1228,
-      "lon": -58.1509,
-      "pasa": "Hay agua en la calle",
-      "fecha": "2026-12-28"
-    },
-    {
-      "lat": -26.1473,
-      "lon": -58.1593,
-      "pasa": "El agua está cerca, todavía no entró",
-      "fecha": "2026-12-28"
-    },
-    {
-      "lat": -26.1398,
-      "lon": -58.1937,
-      "pasa": "Hay agua en la calle",
-      "fecha": "2026-12-28",
-      "comentario": "Sube desde el brazo del riacho Formosa y sube por esa calle; se necesita limpieza de desagües urgente."
-    },
-    {
-      "lat": -26.2037,
-      "lon": -58.2128,
-      "pasa": "Hay agua en la calle",
-      "fecha": "2026-12-28",
-      "comentario": "En San Juan Bautista ya hay agua. No dijo en qué calle: el punto marca el barrio, no el lugar."
-    },
-    {
       "lat": -26.1694,
       "lon": -58.2377,
       "pasa": "El agua está cerca, todavía no entró",
       "fecha": "2026-12-29"
-    },
-    {
-      "lat": -26.1375,
-      "lon": -58.1478,
-      "pasa": "Hay agua en la calle",
-      "fecha": "2026-12-28",
-      "comentario": "En el barrio 6 de Enero volvió a rebalsar el agua, en la zona de la Av. Cánepa y el zanjón, según un video público y un vecino. El punto es aproximado.",
-      "enlace": "https://www.instagram.com/p/Dhg7LhdCjz1/"
     },
     {
       "lat": -26.1948,
@@ -203,12 +148,6 @@
       "comentario": "Por la calle 263 el agua pasó la Av. Cánepa y estaba casi en Guastalla. Los vecinos pusieron una barricada para los autos. El vecino cree que fue por la lluvia. Punto aproximado."
     },
     {
-      "lat": -26.1862,
-      "lon": -58.232,
-      "pasa": "Hay agua en la calle",
-      "fecha": "2027-01-01"
-    },
-    {
       "lat": -26.1579,
       "lon": -58.1922,
       "pasa": "El agua está cerca, todavía no entró",
@@ -221,6 +160,12 @@
       "pasa": "Hay agua en casas",
       "fecha": "2027-01-01",
       "comentario": "El agua llegó hasta Coronel Bogado y 5°. Calle Escozina."
+    },
+    {
+      "lat": -26.1858,
+      "lon": -58.2309,
+      "pasa": "Hay agua en la calle",
+      "fecha": "2027-01-01"
     }
   ]
 }
